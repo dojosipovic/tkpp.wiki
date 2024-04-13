@@ -129,8 +129,14 @@
 |Stvarni rezultat| Forma se zatvara |
 |Status| Prošao |
 |ID| S0X_C12 |
-|Opis| Izzmjena datuma i vremena |
+|Opis| Izmjena datuma i vremena |
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. odabrati bilo koji datum <br> 4. Upisati bilo koje vrijeme <br> 5. Kliknuti na gumb "Spremi" |
 |Očekivani rezultat| Nakon unosa neispravnog vremena, automatski se popravlja, forma se zatvara i događaj se ažurira |
+|Stvarni rezultat| Forma se zatvara |
+|Status| Prošao |
+|ID| S0X_C13 |
+|Opis| Odustajanje od izmjena |
+|Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Kliknuti na gumb "Odustani" |
+|Očekivani rezultat| Forma se zatvara, događaj ostaje nepromijenjen bez obzira na promijenjene datelje |
 |Stvarni rezultat| Forma se zatvara |
 |Status| Prošao |
