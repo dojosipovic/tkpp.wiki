@@ -122,3 +122,15 @@
 |Očekivani rezultat| Prikazuje se upozorenje da mjesto ne smije biti dulje od 30 znakova|
 |Stvarni rezultat| Prikazuje se upozorenje |
 |Status| Prošao |
+|ID| S0X_C11 |
+|Opis| Mjesto je manje od 30 znakova|
+|Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. U mjesto ne napisati više od 30 znakova <br> 4. Kliknuti na gumb "Spremi" |
+|Očekivani rezultat| Forma se zatvara i događaj je ažuriran |
+|Stvarni rezultat| Forma se zatvara |
+|Status| Prošao |
+|ID| S0X_C12 |
+|Opis| Izzmjena datuma i vremena |
+|Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. odabrati bilo koji datum <br> 4. Upisati bilo koje vrijeme <br> 5. Kliknuti na gumb "Spremi" |
+|Očekivani rezultat| Nakon unosa neispravnog vremena, automatski se popravlja, forma se zatvara i događaj se ažurira |
+|Stvarni rezultat| Forma se zatvara |
+|Status| Prošao |
