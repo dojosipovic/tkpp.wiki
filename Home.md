@@ -92,8 +92,33 @@
 |Očekivani rezultat| Prikazuje se upozorenje da naziv ne smije biti dulji od 25 znakova|
 |Stvarni rezultat| Prikazuje se upozorenje |
 |Status| Prošao |
+|ID| S0X_C06 |
 |Opis| Naziv događaja je dobre veličine|
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Upisati naziv događaja koji nije dulji od 25 znakova <br> 4. Kliknuti na gumb "Spremi" |
 |Očekivani rezultat| Forma se zatvara i naziv događaja u sustavu je promijenjen |
+|Stvarni rezultat| Prikazuje se upozorenje |
+|Status| Prošao |
+|ID| S0X_C07 |
+|Opis| Opis je prazan|
+|Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Obrisati opis događaja <br> 4. Kliknuti na gumb "Spremi" |
+|Očekivani rezultat| Prikazuje se upozorenje da opis ne smije biti prazan |
+|Stvarni rezultat| Prikazuje se upozorenje |
+|Status| Prošao |
+|ID| S0X_C08 |
+|Opis| Opis je prazan|
+|Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Obrisati opis događaja <br> 4. Kliknuti na gumb "Spremi" |
+|Očekivani rezultat| Prikazuje se upozorenje da opis ne smije biti prazan |
+|Stvarni rezultat| Prikazuje se upozorenje |
+|Status| Prošao |
+|ID| S0X_C09 |
+|Opis| Mjesto je prazno|
+|Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Obrisati mjesto događaja <br> 4. Kliknuti na gumb "Spremi" |
+|Očekivani rezultat| Prikazuje se upozorenje da mjesto ne smije biti prazno |
+|Stvarni rezultat| Prikazuje se upozorenje |
+|Status| Prošao |
+|ID| S0X_C10 |
+|Opis| Mjesto je prevelike duljine |
+|Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. U mjesto napisati više od 30 znakova <br> 4. Kliknuti na gumb "Spremi" |
+|Očekivani rezultat| Prikazuje se upozorenje da mjesto ne smije biti dulje od 30 znakova|
 |Stvarni rezultat| Prikazuje se upozorenje |
 |Status| Prošao |
