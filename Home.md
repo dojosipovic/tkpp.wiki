@@ -31,10 +31,16 @@
 |Naslov| Filtriranje i pretraživanje događaja |
 |Svrha| Prikazuju se događaji filtrirani prema zadanim kriterijima |
 |Preduvjeti| Korisnik je prijavljen u sustav, nalazi se na glavnoj formi i ima pristup internetskoj vezi |
-||Testni slučajevi|
+||**Testni slučajevi**|
 |ID| S0X_C01 |
 |Opis| Korisnik pritisne gumb "Pretraži" |
 |Popis testnih koraka| 1. Korisnik NE unosi nikakve parametre <br> 2. U polje za datum bi se trebao nalaziti današnji datum <br> 3. Korisnik pristisne gumb "Pretraži" |
 |Očekivani rezultat| Izlistani su svi događaji koji započinju na današnji datum ili kasnije |
 |Stvarni rezultat| Prikazani su događaji filtrirani prema unešenom datumu |
+|Status| Prošao |
+|ID| S0X_C02 |
+|Opis| Korisnik pretražuje događaj prema nazivu i datumu |
+|Popis testnih koraka| 1. Korisnik unosi pojam u tražilicu <br> 2. U polje za datum odabire od kojeg datuma želi vidjeti događaje <br> 3. Korisnik pristisne gumb "Pretraži" |
+|Očekivani rezultat| Izlistani događaji započinju na današnji datum ili kasnije i sadrže ključni pojam u nazivu |
+|Stvarni rezultat| Prikazani su događaji filtrirani prema unešenom datumu i nazivu |
 |Status| Prošao |
