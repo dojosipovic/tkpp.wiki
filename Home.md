@@ -44,3 +44,15 @@
 |Očekivani rezultat| Izlistani događaji započinju na današnji datum ili kasnije i sadrže ključni pojam u nazivu |
 |Stvarni rezultat| Prikazani su događaji filtrirani prema unešenom datumu i nazivu |
 |Status| Prošao |
+|ID| S0X_C03 |
+|Opis| Korisnik pretražuje događaj prema mjestu održavanja |
+|Popis testnih koraka| 1. U polje za datum odabire od kojeg datuma želi vidjeti <br> 2. Korisnik upisuje pojam prema kojem se filtriraju događaji <br> 3. Korisnik pristisne gumb "Pretraži" <br> 4. Korisnik odabire mjesto održavanja u padajućem izborniku |
+|Očekivani rezultat| Izlistani događaji započinju na današnji datum ili kasnije i sadrže ključni pojam u nazivu te imaju odabrano mjesto održavanja |
+|Stvarni rezultat| Prikazani su događaji filtrirani prema unešenom datumu, nazivu i mjestu održavanja |
+|Status| Prošao |
+|ID| S0X_C04 |
+|Opis| Osvježavanje događaja |
+|Popis testnih koraka| 1. Korisnik filtrira događaja po svojoj volji <br> 2. Korisnik pritisne gumb "Osvježi" |
+|Očekivani rezultat| Kriteriji filtriranja se zanemaruju i pokazuju se svi događaji u sustavu |
+|Stvarni rezultat| Prikazani su svi događaji u sustavu |
+|Status| Prošao |
