@@ -56,3 +56,16 @@
 |Očekivani rezultat| Kriteriji filtriranja se zanemaruju i pokazuju se svi događaji u sustavu |
 |Stvarni rezultat| Prikazani su svi događaji u sustavu |
 |Status| Prošao |
+
+|S0X|Scenarij X|
+|---|---|
+|Naslov| Izmjena podataka događaja |
+|Svrha| Osigurati pravilnu izmjenu podataka događaja |
+|Preduvjeti| Korisnik je prijavljen u sustav, nalazi se na glavnoj formi i ima pristup internetskoj vezi |
+||**Testni slučajevi**|
+|ID| S0X_C01 |
+|Opis| Korisnik nije administrator |
+|Popis testnih koraka| 1. Korisnik ne može kliknuti na gumb "Izmijeni podatke" |
+|Očekivani rezultat| Korisnik ne može vidjeti gumb "Izmjeni podatke" |
+|Stvarni rezultat| Korisniku nije prikazan gumb "Izmjeni podatke" |
+|Status| Prošao |
