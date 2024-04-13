@@ -69,3 +69,31 @@
 |Očekivani rezultat| Korisnik ne može vidjeti gumb "Izmjeni podatke" |
 |Stvarni rezultat| Korisniku nije prikazan gumb "Izmjeni podatke" |
 |Status| Prošao |
+|ID| S0X_C02 |
+|Opis| Nije odabran događaj |
+|Popis testnih koraka| 1. Filtrirati događaje da se ne prikazuje niti jedan <br> 2. Kliknuti na gumb "Izmjeni podatke" |
+|Očekivani rezultat| Prikazuje se upozorenje da nije odabran niti jedan događaj - "Morate odabrati događaj" |
+|Stvarni rezultat| Prikazuje se upozorenje |
+|ID| S0X_C03 |
+|Opis| Odabran je događaj |
+|Popis testnih koraka| 1. Odabrati događaj u sustavu <br> 2. Kliknuti na gumb "Izmjeni podatke" |
+|Očekivani rezultat| Otvara se forma s nazivom događaja na kojoj se izmjenjuju podaci |
+|Stvarni rezultat| Otvara se forma |
+|Status| Prošao |
+|ID| S0X_C04 |
+|Opis| Naziv događaja je prazan |
+|Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Izbrisati naziv događaja <br> 4. Kliknuti na gumb "Spremi" |
+|Očekivani rezultat| Prikazuje se upozorenje da naziv ne smije biti prazan |
+|Stvarni rezultat| Prikazuje se upozorenje |
+|Status| Prošao |
+|ID| S0X_C05 |
+|Opis| Naziv događaja je prevelik |
+|Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Upisati naziv događaja dulji od 25 znakova <br> 4. Kliknuti na gumb "Spremi" |
+|Očekivani rezultat| Prikazuje se upozorenje da naziv ne smije biti dulji od 25 znakova|
+|Stvarni rezultat| Prikazuje se upozorenje |
+|Status| Prošao |
+|Opis| Naziv događaja je dobre veličine|
+|Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Upisati naziv događaja koji nije dulji od 25 znakova <br> 4. Kliknuti na gumb "Spremi" |
+|Očekivani rezultat| Forma se zatvara i naziv događaja u sustavu je promijenjen |
+|Stvarni rezultat| Prikazuje se upozorenje |
+|Status| Prošao |
