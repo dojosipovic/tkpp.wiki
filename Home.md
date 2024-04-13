@@ -39,8 +39,8 @@
 |Stvarni rezultat| Prikazani su događaji filtrirani prema unešenom datumu |
 |Status| Prošao |
 |ID| S0X_C02 |
-|Opis| Korisnik pretražuje događaj prema nazivu i datumu |
-|Popis testnih koraka| 1. Korisnik unosi pojam u tražilicu <br> 2. U polje za datum odabire od kojeg datuma želi vidjeti događaje <br> 3. Korisnik pristisne gumb "Pretraži" |
+|Opis| Korisnik pretražuje događaj prema nazivu i datumu i vremenu |
+|Popis testnih koraka| 1. Korisnik unosi pojam u tražilicu <br> 2. U polje za datum odabire od kojeg datuma želi vidjeti događaje <br> 3. U polje za vrijeme unosi vrijeme početka događaja <br> 4. Korisnik pristisne gumb "Pretraži" |
 |Očekivani rezultat| Izlistani događaji započinju na današnji datum ili kasnije i sadrže ključni pojam u nazivu |
 |Stvarni rezultat| Prikazani su događaji filtrirani prema unešenom datumu i nazivu |
 |Status| Prošao |
