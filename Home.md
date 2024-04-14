@@ -26,6 +26,28 @@
 |Stvarni rezultat| ... |
 |Status| Pao/prošao |
 
+|S01|Scenarij 1|
+|---|---|
+|Naslov| Upravljanje korisničkim računom |
+|Svrha| Osigurati da se postojeći korisnik može prijaviti u aplikaciju i da može promijeniti svoju lozinku ako za time ima potrebe. |
+|Preduvjeti| Za prijavu u aplikaciju korisnik mora biti prethodno registriran. Za promijenu lozinke korisnik mora biti prijavljen u aplikaciju i mora se nalaziti na profilu. |
+||Testni slučajevi|
+|ID| S01_C01 |
+|Opis| Prijava korisnika u aplikaciju |
+|Preduvjeti| 1. Korisnik je registriran <br> 2. Korisnik se nalazi na zaslonu za prijavu u aplikaciju|
+|Popis testnih koraka| 1. Korisnik ispunjava polje za unos korisničkog imena <br> 2. Korisnik ispunjava polje za unos lozinke <br> 3. Korisnik pritisne na gumb "PRIJAVI SE"|
+|Očekivani rezultat| 1. Korisnik je unio točne podatke za prijavu <br> 2. Korisnik je ušao u aplikaciju |
+|Stvarni rezultat| Korisnik se uspješno prijavio u aplikaciju |
+|Status| Prošao |
+|ID| S01_C02 |
+|Opis| Promjena lozinke korisnika |
+|Popis testnih koraka| 1. Korisnik je prijavljen u aplikaciju <br> 2. Korisnik se nalazi na glavnoj formi <br> 3. Korisnik pritisne na gumb "Profil" <br> Korisnik se nalazi na formi profil <br> 4. Korisnik mijenja lozinku tako što u prvo polje unosi staru lozinku <br> 5. U drugo polje korisnik unosi novu lozinku <br> 6. U treće polje korisnik ponovno unosi novu lozinku <br> 7. Korisnik pritisne na gumb "Spremi" |
+|Očekivani rezultat| Korisnik je zamijenio postojeću lozinku sa novo kreiranom lozinkom |
+|Stvarni rezultat| Korisnik je promijenio svoju staru lozinku |
+|Status| Prošao |
+
+
+
 |S0X|Scenarij X|
 |---|---|
 |Naslov| Filtriranje i pretraživanje događaja |
@@ -140,3 +162,16 @@
 |Očekivani rezultat| Forma se zatvara, događaj ostaje nepromijenjen bez obzira na promijenjene datelje |
 |Stvarni rezultat| Forma se zatvara |
 |Status| Prošao |
+
+|S08|Scenarij X|
+|---|---|
+|Naslov|  |
+|Svrha| ... |
+|Preduvjeti| ... |
+||Testni slučajevi|
+|ID| S01_C01 |
+|Opis| ... |
+|Popis testnih koraka| 1. abc <br> 2.def |
+|Očekivani rezultat| ... |
+|Stvarni rezultat| ... |
+|Status| Pao/prošao |
