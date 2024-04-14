@@ -165,13 +165,80 @@
 
 |S08|Scenarij X|
 |---|---|
-|Naslov|  |
-|Svrha| ... |
-|Preduvjeti| ... |
+|Naslov| Moogućnost izmjene teme aplikacije (tamna/sjetla) i jezika (hrvatski/engleski) |
+|Svrha| Osigurati korisniku mogućnost vizualne prilagodbe izgleda aplikacije promjenom teme i mogućnost promjene jezika aplikacije  |
+|Preduvjeti| 1. Korisnik mora biti logiran u aplikaciju <br> 2. Korisnik se mora nalaziti na "Profilu" |
 ||Testni slučajevi|
-|ID| S01_C01 |
-|Opis| ... |
-|Popis testnih koraka| 1. abc <br> 2.def |
-|Očekivani rezultat| ... |
-|Stvarni rezultat| ... |
-|Status| Pao/prošao |
+|ID| S08_C01 |
+|Opis| Promijena teme aplikacije |
+|Popis testnih koraka| 1. Pritisnuti na gumb pored "Change Theme" |
+|Očekivani rezultat| Izgled svih formi mijenja se u tamnu temu, svi natpisi mojenjaju boju u bijelu |
+|Stvarni rezultat| Tema cijele aplikacije postala je tamna, sva slova su bijele boje|
+|Status| Prošao |
+|ID| S08_C02 |
+|Opis| Promijena jezika aplikacije |
+|Popis testnih koraka| 1. Nalazimo se na profilu <br> 2. Pritisnuti na padajući izbornik <br> 3. Odabrati jezik |
+|Očekivani rezultat| Nakon odabira jezika, jezik se na svim formama u aplikaciji mijenja |
+|Stvarni rezultat| Jezik se je promijenio na svim formama|
+|Status| Prošao |
+
+|S09|Scenarij|
+|---|---|
+|Naslov| Upravljanje kategorijama |
+|Svrha| Omogućiti korisniku dodavanje nove kategorije događaja. Omogućti pregled zahtjeva za kategoriju, njegovu izmjenu ili prihvaćanje |
+|Preduvjeti| 1. Korisnik je prijavljen u sustav <br> 2. Korisnik se nalazi na zaslonu kategorije|
+||Testni slučajevi|
+|ID| S09_C01 |
+|Opis| Dodavanje nove kategorije |
+|Popis testnih koraka| 1. Korisnik se nalazi na zaslonu kategorije <br> 2. Korisnik pritisne na gumb "Dodaj" <br> 3. Korisnik unosi naziv kategorije u polje za unos <br> 4. Korisnik pritisne na gumb "Spremi"|
+|Očekivani rezultat| Nova kategorija doda se u tablicu kategorija |
+|Stvarni rezultat| Dodana je novokreirana kategorija |
+|Status| Prošao |
+|ID| S09_C02 |
+|Opis| Odustajanje od dodavanja nove kategorije |
+|Popis testnih koraka| 1. Korisnik se nalazi na zaslonu kategorije <br> 2. Korisnik pritisne na gumb "Dodaj" <br> 3. Korisnik unosi naziv kategorije u polje za unos <br> 4. Korisnik pritisne na gumb "Odustani"|
+|Očekivani rezultat| Nova kategorija se ne dodaje na popis kategorija |
+|Stvarni rezultat| Polje za dodavanje nove kategorije se zatvara i nova kategorija nije dodana na popis kategorija |
+|Status| Prošao |
+|ID| S09_C03 |
+|Opis| Spremanje popisa kategorija kao PDF |
+|Popis testnih koraka| 1. Korisnik se nalazi na zaslonu kategorije <br> 2. Korisnik pritisne na gumb "Spremi kao PDF" |
+|Očekivani rezultat| Kreira se PDF dokument sa popisom svih kreiranih kategorija |
+|Stvarni rezultat| Kreirao se PDF dokument sa kategorijama |
+|Status| Prošao |
+|ID| S09_C04 |
+|Opis| Pregled zahtjeva za novom kategorijom |
+|Popis testnih koraka| 1. Korisnik se nalazi na zaslonu kategorije <br> 2. Korisnik pritisne na gumb "Zahtjevi" |
+|Očekivani rezultat| Otvara se forma za pregled zahtjevima za novu kategoriju |
+|Stvarni rezultat| Otvorila se forma sa zahtjevima za kategoriju |
+|Status| Prošao |
+|ID| S09_C05 |
+|Opis| Prihvaćanje zahtjeva za novom kategorijom |
+|Popis testnih koraka| 1. Korisnik se nalazi na zaslonu Zahtjev za kategoriju <br> 2. Korisnik odabere redak u tablici <br> 3. Korisnik pritisne gumb "Prihvati" |
+|Očekivani rezultat| Odabran zahtjev za kategoriju je prihvaćen i dodan u tablicu sa popisom svih kategorija |
+|Stvarni rezultat| Zahtjev je prihvaćen i više nije vidljiv u tablici zahtjeva za novu kategoriju |
+|Status| Prošao |
+|ID| S09_C06 |
+|Opis| Odbijanje zahtjeva za novom kategorijom |
+|Popis testnih koraka| 1. Korisnik se nalazi na zaslonu Zahtjev za kategoriju <br> 2. Korisnik odabere redak u tablici <br> 3. Korisnik pritisne gumb "Odbaci" |
+|Očekivani rezultat| Odabran zahtjev za kategoriju je odbijen i uklonjen iz tablice zahtjeva za novu kategoriju |
+|Stvarni rezultat| Zahtjev je odbijen i više nije vidljiv u tablici |
+|Status| Prošao |
+|ID| S09_C07 |
+|Opis| Izmjena podataka zahtjeva za novom kategorijom |
+|Popis testnih koraka| 1. Korisnik se nalazi na zaslonu Zahtjev za kategoriju <br> 2. Korisnik odabere redak u tablici <br> 3. Korisnik pritisne gumb "Izmijeni podatke" <br> 4. Korisnik mijenja naziv kategorije <br> 5. Korisnik pritisne gumb "Spremi"|
+|Očekivani rezultat| Izmijenjeni zahtjev za kategorijom je prihvaćen i vidljiv je u tablici sa popisom svih kategorija  |
+|Stvarni rezultat| Zahtjev je izmijenjen i prihvaćen |
+|Status| Prošao |
+|ID| S09_C08 |
+|Opis| Odustajaje od izmjene podataka zahtjeva za novom kategorijom |
+|Popis testnih koraka| 1. Korisnik se nalazi na zaslonu Zahtjev za kategoriju <br> 2. Korisnik odabere redak u tablici <br> 3. Korisnik pritisne gumb "Izmijeni podatke" <br> 4. Korisnik mijenja naziv kategorije <br> 5. Korisnik pritisne gumb "Odustani"|
+|Očekivani rezultat| Odustalo se od izmjene zahtjeva za novom kategorijom i zahtjev se i dalje nalazi u tablici zahtjeva za novom kategorijom  |
+|Stvarni rezultat| Promjene izmjene su odbaćene i zahtjev se nalazi u tablici zahtjeva za novom kategorijom |
+|Status| Prošao |
+|ID| S09_C09 |
+|Opis| Spremanje popisa zahtjeva za novom kategorijom kao PDF |
+|Popis testnih koraka| 1. Korisnik se nalazi na zaslonu Zahtjev za kategoriju <br> 2. Korisnik pritisne na gumb "Spremi kao PDF" |
+|Očekivani rezultat| Kreira se PDF dokument sa popisom svih kreiranih zahtjeva za novom kategorijom |
+|Stvarni rezultat| Kreirao se PDF dokument sa zahtjevima za novom kategorijom |
+|Status| Prošao |
