@@ -163,6 +163,37 @@
 |Stvarni rezultat| Forma se zatvara |
 |Status| Prošao |
 
+|S0X|Scenarij X|
+|---|---|
+|Naslov| Obustavljanje i brisanje događaja |
+|Svrha| Omogućiti moderatorima i administratorima sustava obustavljanje korisničkih događaja i omogućiti administratorima brisanje željenih događaja iz baze podataka |
+|Preduvjeti| Korisnik je prijavljen u sustav, nalazi se na glavnoj formi i ima pristup internetskoj vezi |
+||**Testni slučajevi**|
+|ID| S0X_C01 |
+|Opis| Korisnik nije administrator |
+|Popis testnih koraka| 1. Korisnik ne može kliknuti na gumb "Obriši" <br> 2. Korisnik vidi gumb "Obustavi" |
+|Očekivani rezultat| Korisnik ne može vidjeti gumb "Obriši", ali vidi gumb "Obustavi" |
+|Stvarni rezultat| Korisniku nije prikazan gumb "Obriši", ali vidi gumb "Obustavi" |
+|Status| Prošao |
+|ID| S0X_C02 |
+|Opis| Korisnik je administrator |
+|Popis testnih koraka| 1. Korisnik može kliknuti na gumb "Obriši" <br> 2. Korisnik vidi gumb "Obustavi" |
+|Očekivani rezultat| Korisnik može vidjeti gumb "Obriši" i "Obustavi" |
+|Stvarni rezultat| Korisniku su prikauani gumb "Obriši" i "Obustavi" |
+|Status| Prošao |
+|ID| S0X_C02 |
+|Opis| Korisnik obustavlja događaj koji nije odabran |
+|Popis testnih koraka| 1. Korisnik filtrira događaje tako da nije prikazan niti jedan događaj <br> 2. Korisnik odabire gumb "Obustavi" |
+|Očekivani rezultat| Prikazuje se opozorenje kako nije odabran događaj |
+|Stvarni rezultat| Prikazuje se upozorenje |
+|Status| Prošao |
+|ID| S0X_C03 |
+|Opis| Korisnik obustavlja događaj koji nije odabran |
+|Popis testnih koraka| 1. Korisnik filtrira događaje tako da nije prikazan niti jedan događaj <br> 2. Korisnik odabire gumb "Obustavi" |
+|Očekivani rezultat| Prikazuje se opozorenje kako nije odabran događaj |
+|Stvarni rezultat| Prikazuje se upozorenje |
+|Status| Prošao |
+
 |S08|Scenarij X|
 |---|---|
 |Naslov| Moogućnost izmjene teme aplikacije (tamna/sjetla) i jezika (hrvatski/engleski) |
