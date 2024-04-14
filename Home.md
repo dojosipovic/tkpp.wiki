@@ -179,19 +179,43 @@
 |Opis| Korisnik je administrator |
 |Popis testnih koraka| 1. Korisnik može kliknuti na gumb "Obriši" <br> 2. Korisnik vidi gumb "Obustavi" |
 |Očekivani rezultat| Korisnik može vidjeti gumb "Obriši" i "Obustavi" |
-|Stvarni rezultat| Korisniku su prikauani gumb "Obriši" i "Obustavi" |
+|Stvarni rezultat| Korisniku su prikazani gumb "Obriši" i "Obustavi" |
 |Status| Prošao |
 |ID| S0X_C02 |
 |Opis| Korisnik obustavlja događaj koji nije odabran |
 |Popis testnih koraka| 1. Korisnik filtrira događaje tako da nije prikazan niti jedan događaj <br> 2. Korisnik odabire gumb "Obustavi" |
-|Očekivani rezultat| Prikazuje se opozorenje kako nije odabran događaj |
+|Očekivani rezultat| Prikazuje se upozorenje kako nije odabran događaj |
 |Stvarni rezultat| Prikazuje se upozorenje |
 |Status| Prošao |
 |ID| S0X_C03 |
 |Opis| Korisnik obustavlja događaj koji nije odabran |
 |Popis testnih koraka| 1. Korisnik filtrira događaje tako da nije prikazan niti jedan događaj <br> 2. Korisnik odabire gumb "Obustavi" |
-|Očekivani rezultat| Prikazuje se opozorenje kako nije odabran događaj |
+|Očekivani rezultat| Prikazuje se upozorenje kako nije odabran događaj |
 |Stvarni rezultat| Prikazuje se upozorenje |
+|Status| Prošao |
+|ID| S0X_C04 |
+|Opis| Korisnik obustavlja događaj koji nije obustavljen |
+|Popis testnih koraka| 1. Korisnik odabire događaj koji nema status "obustavljen" <br> 2. Korisnik odabire gumb "Obustavi" <br> 3. Korisnik potvrđuje radnju |
+|Očekivani rezultat| Događaj ima status "Obustavljen" |
+|Stvarni rezultat| Događaj ima status "Obustavljen" |
+|Status| Prošao |
+|ID| S0X_C04 |
+|Opis| Korisnik obustavlja događaj koji je obustavljen |
+|Popis testnih koraka| 1. Korisnik odabire događaj koji ima status "obustavljen" <br> 2. Korisnik odabire gumb "Obustavi" <br> 3. Korisnik potvrđuje radnju |
+|Očekivani rezultat| Prikazuje se greška |
+|Stvarni rezultat| Prikazuje se greška |
+|Status| Prošao |
+|ID| S0X_C05 |
+|Opis| Korisnik briše događaj koji nije odabran |
+|Popis testnih koraka| 1. Korisnik filtrira događaje tako da nije prikazan niti jedan događaj <br> 2. Korisnik odabire gumb "Obriši" |
+|Očekivani rezultat| Prikazuje se greška |
+|Stvarni rezultat| Prikazuje se greška |
+|Status| Prošao |
+|ID| S0X_C06 |
+|Opis| Korisnik briše odabrani događaj |
+|Popis testnih koraka| 1. Korisnik odabire željeni događaj <br> 2. Korisnik odabire gumb "Obriši" <br> 3. Korisnik potvrđuje radnju |
+|Očekivani rezultat| Događaj više ne postoji |
+|Stvarni rezultat| Događaj se ne prikazuje |
 |Status| Prošao |
 
 |S08|Scenarij X|
