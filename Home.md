@@ -218,6 +218,43 @@
 |Stvarni rezultat| Događaj se ne prikazuje |
 |Status| Prošao |
 
+|S0X|Scenarij X|
+|---|---|
+|Naslov| Upravljanje sudionicima događaja |
+|Svrha| Omogućiti moderatorima i administratorima manipulaciju sudionika određenog događaja |
+|Preduvjeti| Korisnik je prijavljen u sustav, nalazi se na glavnoj formi i ima pristup internetskoj vezi |
+||**Testni slučajevi**|
+|ID| S0X_C01 |
+|Opis| Prikaz sudionika neodabranog događaja |
+|Popis testnih koraka| 1. Korisnik filtrira događaje tako da se ne prikazuje niti jedan događaj <br> 2. Korisnik klikne gumb "Sudionici" |
+|Očekivani rezultat| Ne otvara se forma sa sudioncima |
+|Stvarni rezultat| Ne otvara se forma sa sudioncima |
+|Status| Prošao |
+|ID| S0X_C02 |
+|Opis| Zabrana pristupa nad događajem koji nema sudionike |
+|Popis testnih koraka| 1. Korisnik odabire događaj koji nema sudionike <br> 2. Korisnik klikne gumb "Sudionici" <br> 3. Korisnik odabire gumb "Zabrani pristup" |
+|Očekivani rezultat| Prikazuje se greška |
+|Stvarni rezultat| Prikazuje se greška |
+|Status| Prošao |
+|ID| S0X_C03 |
+|Opis| Izbacivanje sudionika nad događajem koji nema sudionike |
+|Popis testnih koraka| 1. Korisnik odabire događaj koji nema sudionike <br> 2. Korisnik klikne gumb "Sudionici" <br> 3. Korisnik odabire gumb "Izbaci" |
+|Očekivani rezultat| Prikazuje se greška |
+|Stvarni rezultat| Prikazuje se greška |
+|Status| Prošao |
+|ID| S0X_C04 |
+|Opis| Izbacivanje sudionika događaja |
+|Popis testnih koraka| 1. Korisnik odabire događaj koji ima sudionike <br> 2. Korisnik klikne gumb "Sudionici" <br> 3. Korisnik odabire gumb "Izbaci" <br> 4. Korisnik potvrđuje radnju |
+|Očekivani rezultat| Korisnik se više ne nalazi na popisu sudionika |
+|Stvarni rezultat| Korisnik se više ne nalazi na popisu sudionika |
+|Status| Prošao |
+|ID| S0X_C05 |
+|Opis| Zabrana pristupa sudioniku događaja |
+|Popis testnih koraka| 1. Korisnik odabire događaj koji ima sudionike <br> 2. Korisnik klikne gumb "Sudionici" <br> 3. Korisnik odabire gumb "Zabrani pristup" <br> 4. Korisnik potvrđuje radnju |
+|Očekivani rezultat| Korisnik se više ne nalazi na popisu sudionika |
+|Stvarni rezultat| Korisnik se više ne nalazi na popisu sudionika |
+|Status| Prošao |
+
 |S08|Scenarij X|
 |---|---|
 |Naslov| Moogućnost izmjene teme aplikacije (tamna/sjetla) i jezika (hrvatski/engleski) |
