@@ -43,7 +43,21 @@ Minimalne specifikacije računala potrebne za provedbu testiranja Event Buddy ap
 Sve ove korake potrebno je zadovoljiti kako bi svi članovi tima imali jednake predispozicije i mogli zajedno raditi na projektnom zadatku. S obzirom na timski rad koriste se alati za verzioniranje programskog koda i napisanih testova.
 
 ### Alati i tehnologije
+Od dodatnih tehnologija potrebno je instalirati nekoliko proširenja unutar Visual Studia.
+Potrebno je instalirati SpecFlow testni okvir koji podržava Behavior-Driven Development. Nakon instalacije potrebno ga je upariti sa MSTest okvirom za jedinično testiranje.
+
+Sljedeće kako bi mogli pokrenuti WinAppDriver alat koji je potreban kako bi interakcija sa grafičkim sučeljem bila moguća, potrebno je u Windowsima uključiti Developer mode unutar Developer settings.
+Sada unutar kreiranog SpecFlow projekta u Visual studiu potrebno je dodati Appium.WebDriver NuGet package za pisanje testova.
+Od velike koristi je alat Accessibility Insigts koji služi za lociranje elemenata grafičkog sučelja.
+
 ### Metrike
+* **Količina testova** - broj testova mjeri ukupan broj testova koji su razvijeni za aplikaciju. Ova metrika JE korisna za praćenje opsega testiranja i kao osiguranje da su svi važni dijelovi aplikacije testirani
+* **Broj prolaznih i neuspješnih testova** - metrika pruža uvid u postotak testova koji su uspješno prošli i onih koji su pali. Visok postotak prolaznih testova može ukazivati na dobru kvalitetu aplikacije, dok visok postotak palih testova može ukazati na probleme koji zahtijevaju popravak
+* **Pokrivenost koda** - metrika mjeri postotak izvornog koda koji je pokriven testovima. Viša pokrivenost koda rezultira većom kvalitetom aplikacije, ali visoka pokrivenost ne mora značiti da su svi slučajevi ispitani
+* **Vrijeme izvršavanja testova** - metrika mjeri koliko vremena je potrebno za izvršavanje svih testova u okviru testnog paketa ili cjeline. Kraće vrijeme izvršavanja može ukazivati na efikasno izvršavanje testova i optimizirani testni proces
+* **Složenost testova** - metrika mjeri složenost pojedinačnih testova. Visoka složenost testova može otežati održavanje i izvršavanje testova, dok niža složenost olakšava razumijevanje i upravljanje testovima
+* **Pokrivenost funkcionalnosti** - metrika mjeri postotak funkcionalnosti aplikacije koje su pokrivene testovima. Visoka pokrivenost funkcionalnosti osigurava da su svi dijelovi aplikacije testirani, što smanjuje rizik od neotkrivenih grešaka
+
 ### Izvještavanje
 ### Testni tim
 ### Kriteriji uspjeha
