@@ -453,12 +453,6 @@ Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet
 |Očekivani rezultat| Odustalo se od izmjene zahtjeva za novom kategorijom i zahtjev se i dalje nalazi u tablici zahtjeva za novom kategorijom  |
 |Stvarni rezultat| Promjene izmjene su odbaćene i zahtjev se nalazi u tablici zahtjeva za novom kategorijom |
 |Status| Prošao |
-|ID| S09_C08 |
-|Opis| Spremanje popisa zahtjeva za novom kategorijom kao PDF |
-|Popis testnih koraka| 1. Korisnik se nalazi na zaslonu Zahtjev za kategoriju <br> 2. Korisnik pritisne na gumb "Spremi kao PDF" |
-|Očekivani rezultat| Kreira se PDF dokument sa popisom svih kreiranih zahtjeva za novom kategorijom |
-|Stvarni rezultat| Kreirao se PDF dokument sa zahtjevima za novom kategorijom |
-|Status| Prošao |
 
 |S10|Scenarij 10|
 |---|---|
@@ -535,6 +529,38 @@ Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet
     </tr>
   </tbody>
 </table>
+
+<table>
+  <thead>
+    <tr>
+      <td colspan="4" align="center">S0X - NAZIV</td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center">Testni slučajevi</td>
+    </tr>
+    <tr>
+      <td>ID</td>
+      <td>Opis</td>
+      <td>Testirano od</td>
+      <td>Status</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>S01-C01</td>
+      <td>Prijava korisnika u aplikaciju</td>
+      <td>Karlo Mikec</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S01-C02</td>
+      <td>Promjena lozinke korisnika</td>
+      <td>Karlo Mikec</td>
+      <td>Prošao </td>
+    </tr>
+  </tbody>
+</table>
+
 
 <table>
   <thead>
@@ -951,6 +977,97 @@ Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet
   </tbody>
 </table>
 
+<table>
+  <thead>
+    <tr>
+      <td colspan="4" align="center">S08 - Mogućnost izmjene teme aplikacije i jezika</td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center">Testni slučajevi</td>
+    </tr>
+    <tr>
+      <td>ID</td>
+      <td>Opis</td>
+      <td>Testirano od</td>
+      <td>Status</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>S08-C01</td>
+      <td>Promjena teme aplikacije</td>
+      <td>Karlo Mikec</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S08-C02</td>
+      <td>Promjena jezika aplikacije</td>
+      <td>Karlo Mikec</td>
+      <td>Prošao </td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <td colspan="4" align="center">S09 - Upravljanje kategorijama</td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center">Testni slučajevi</td>
+    </tr>
+    <tr>
+      <td>ID</td>
+      <td>Opis</td>
+      <td>Testirano od</td>
+      <td>Status</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>S09-C01</td>
+      <td>Dodavanje nove kategorije</td>
+      <td>Karlo Mikec</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S09-C02</td>
+      <td>Odustajanje od nove kategorije</td>
+      <td>Karlo Mikec</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S09-C03</td>
+      <td>Pregled zahtjeva za novom kategorijom</td>
+      <td>Karlo Mikec</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S09-C04</td>
+      <td>Prihvaćanje zahtjeva za novom kategorijom</td>
+      <td>Karlo Mikec</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S09-C05</td>
+      <td>Odbijanje zahtjeva za novom kategorijom</td>
+      <td>Karlo Mikec</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S09-C06</td>
+      <td>Izmjena podataka zahtjeva za novom kategorijom</td>
+      <td>Karlo Mikec</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S09-C07</td>
+      <td>Odustajanje od izmjene podataka zahtjeva za novom kategorijom</td>
+      <td>Karlo Mikec</td>
+      <td>Prošao </td>
+    </tr>
+  </tbody>
+</table>
 
 
 
