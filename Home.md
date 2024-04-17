@@ -538,6 +538,49 @@ Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet
 <table>
   <thead>
     <tr>
+      <td colspan="4" align="center">S02 - Filtriranje i pretraživanje događaja</td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center">Testni slučajevi</td>
+    </tr>
+    <tr>
+      <td>ID</td>
+      <td>Opis</td>
+      <td>Testirano od</td>
+      <td>Status</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>S02-C01</td>
+      <td>Korisnik pritisne gumb "Pretraži"</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S02-C02</td>
+      <td>Korisnik pretražuje događaj prema nazivu i datumu i vremenu</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S02-C03</td>
+      <td>Korisnik pretražuje događaj prema mjestu održavanja</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S02-C04</td>
+      <td>Osvježavanje događaja</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
       <td colspan="4" align="center">S04 - Nadziranje zajednice</td>
     </tr>
     <tr>
