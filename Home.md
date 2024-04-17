@@ -420,3 +420,52 @@
 |Očekivani rezultat| Kreira se PDF dokument sa popisom svih kreiranih zahtjeva za novom kategorijom |
 |Stvarni rezultat| Kreirao se PDF dokument sa zahtjevima za novom kategorijom |
 |Status| Prošao |
+
+|S10|Scenarij 10|
+|---|---|
+|Naslov| Generiranje izvještaja |
+|Svrha| Spremanje tablica u pdf |
+|Preduvjeti| Korisnik je prijavljen u sustav, nalazi se na glavnoj formi i ima pristup internetskoj vezi |
+||**Testni slučajevi**|
+|ID| S10_C01 |
+|Opis| Korisnik sprema nefiltriranu tablicu događaja u pdf |
+|Popis testnih koraka| 1. Korisnik pritisne gumb "Spremi kao PDF"|
+|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Status| Prošao |
+|ID| S10_C02 |
+|Opis| Korisnik sprema filtriranu tablicu događaja u pdf |
+|Popis testnih koraka| 1. Korisnik filtrira tablicu po želji <br> 2. Korisnik pritisne gumb "Spremi kao PDF" |
+|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Status| Prošao |
+|ID| S10_C03 |
+|Opis| Korisnik sprema sudionike događaja u pdf |
+|Popis testnih koraka| 1. Korisnik odabire događaj sa popisa <br> 2. Korisnik pritisne gumb "Sudionici" <br> 3. Korisnik pritisne gumb "Spremi kao PDF" |
+|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Status| Prošao |
+|ID| S10_C04 |
+|Opis| Korisnik sprema kategorija u pdf |
+|Popis testnih koraka| 1. Korisnik pritisne gumb "Kategorije" <br> 2. Korisnik pritisne gumb "Spremi kao PDF" |
+|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Status| Prošao |
+|ID| S10_C05 |
+|Opis| Korisnik sprema zahtjeve za kategoriju u pdf |
+|Popis testnih koraka| 1. Korisnik pritisne gumb "Kategorije" <br> 2. Korisnik pritisne gumb "Zahtjevi" <br> 3. Korisnik pritisne gumb "Spremi kao PDF" |
+|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Status| Prošao |
+|ID| S10_C06 |
+|Opis| Korisnik sprema korisnike u pdf |
+|Popis testnih koraka| 1. Korisnik pritisne gumb "Korisnici" <br> 2. Korisnik pritisne gumb "Spremi kao PDF" iznad tablice korisnika |
+|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Status| Prošao |
+|ID| S10_C07 |
+|Opis| Korisnik sprema zahtjeve za organizatora u pdf |
+|Popis testnih koraka| 1. Korisnik pritisne gumb "Korisnici" <br> 2. Korisnik pritisne gumb "Spremi kao PDF" iznad tablice zahtjeva za organizatora |
+|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Status| Prošao |
