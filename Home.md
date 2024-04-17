@@ -243,6 +243,67 @@
 |Stvarni rezultat| Događaj se ne prikazuje |
 |Status| Prošao |
 
+|S06|Scenarij 6|
+|---|---|
+|Naslov| Upravljanje korisnicima i zahtjevima |
+|Svrha| Promjena uloga korisnika i odbijanje/prihvaćanje zahtjeva |
+|Preduvjeti| Korisnik je prijavljen u sustav, nalazi se na formi sa korisnicima i zahtjevima te ima pristup internetskoj vezi |
+||**Testni slučajevi**|
+|ID| S06_C01 |
+|Opis| Korisnik vidi tablice sa korisnicima i zahtjevima |
+|Popis testnih koraka| |
+|Očekivani rezultat| Vidimo tablice |
+|Stvarni rezultat| Vidimo tablice |
+|Status| Prošao |
+|ID| S06_C02 |
+|Opis| Otvaranje forme za uređivanje korisnika |
+|Popis testnih koraka| 1. Korisnik odabire korisnika iz liste korisnika <br> 2. Korisnik pritisne gumb "Uredi korisnika" |
+|Očekivani rezultat| Otvara se forma za uređivanje korisnika sa odabranim korisnikom |
+|Stvarni rezultat| Otvara se forma za uređivanje korisnika sa odabranim korisnikom |
+|Status| Prošao |
+|ID| S06_C03 |
+|Opis| Zatvaranje forme za uređivanje korisnika |
+|Popis testnih koraka| 1. Korisnik odabire korisnika iz liste korisnika <br> 2. Korisnik pritisne gumb "Uredi korisnika" <br> 3. Korisnik pritisne gumb "Odustani" |
+|Očekivani rezultat| Zatvara se forma i opet se nalazimo na formi sa korisnicima i zahtjevima |
+|Stvarni rezultat| Zatvara se forma i opet se nalazimo na formi sa korisnicima i zahtjevima |
+|Status| Prošao |
+|ID| S06_C04 |
+|Opis| Korisnik sprema podatke bez novih podataka |
+|Popis testnih koraka| 1. Korisnik odabire korisnika iz liste korisnika <br> 2. Korisnik pritisne gumb "Uredi korisnika" <br> 3. Korisnik pritisne gumb "Spremi" |
+|Očekivani rezultat| Nalazimo se opet na glavnoj formi |
+|Stvarni rezultat| Nalazimo se opet na glavnoj formi |
+|Status| Prošao |
+|ID| S06_C05 |
+|Opis| Korisnik mijenja korisniku ulogu organizatora |
+|Popis testnih koraka| 1. Korisnik odabire korisnika iz liste korisnika <br> 2. Korisnik pritisne gumb "Uredi korisnika" <br> 3. Korisnik pritisne gumb ispod uloge organizator <br> 4. Korisnik pritisne gumb "Spremi" |
+|Očekivani rezultat| Dobivamo poruku o promjeni uloge organizatora |
+|Stvarni rezultat| Dobivamo poruku o promjeni uloge organizatora |
+|Status| Prošao |
+|ID| S06_C06 |
+|Opis| Korisnik mijenja korisniku ulogu moderatora |
+|Popis testnih koraka| 1. Korisnik odabire korisnika iz liste korisnika <br> 2. Korisnik pritisne gumb "Uredi korisnika" <br> 3. Korisnik pritisne gumb ispod uloge moderator <br> 4. Korisnik pritisne gumb "Spremi" |
+|Očekivani rezultat| Dobivamo poruku o promjeni uloge moderatora |
+|Stvarni rezultat| Dobivamo poruku o promjeni uloge moderatora |
+|Status| Prošao |
+|ID| S06_C07 |
+|Opis| Korisnik mijenja korisniku ulogu moderatora i organizatora |
+|Popis testnih koraka| 1. Korisnik odabire korisnika iz liste korisnika <br> 2. Korisnik pritisne gumb "Uredi korisnika" <br> 3. Korisnik pritisne gumb ispod uloge moderator <br> 4. Korisnik pritisne gumb ispod uloge organizatora <br> 5. Korisnik pritisne gumb "Spremi" |
+|Očekivani rezultat| Dobivamo poruku o promjeni uloge moderatora i organizatora |
+|Stvarni rezultat| Dobivamo poruku o promjeni uloge moderatora i organizatora |
+|Status| Prošao |
+|ID| S06_C08 |
+|Opis| Korisnik odbija zahtjeva za organizatora |
+|Popis testnih koraka| 1. Korisnik odabire zahtjev iz liste zahtjeva <br> 2. Korisnik pritisne gumb "Odbij" |
+|Očekivani rezultat| Odabrani zahtjev se makiva iz liste zahtjeva |
+|Stvarni rezultat| Odabrani zahtjev se makiva iz liste zahtjeva |
+|Status| Prošao |
+|ID| S06_C09 |
+|Opis| Korisnik prihvaća zahtjeva za organizatora |
+|Popis testnih koraka| 1. Korisnik odabire zahtjev iz liste zahtjeva <br> 2. Korisnik pritisne gumb "Prihvati" |
+|Očekivani rezultat| Odabranom zahtjevu se promijeni stupac "prihvacen" u označeno |
+|Stvarni rezultat| Odabranom zahtjevu se promijeni stupac "prihvacen" u označeno |
+|Status| Prošao |
+
 |S0X|Scenarij X|
 |---|---|
 |Naslov| Upravljanje sudionicima događaja |
