@@ -19,10 +19,11 @@ Svi učesnici koji su sudjelovali u provedbi razvoja, testiranja i dokumentacije
 ### Raspored testiranja
 | Naziv scenarija | Datum početka | Datum završetka | Rok        | Odgovorna osoba |
 |-----------------|----------------|-----------------|------------|-----------------|
-| Scenario 1      | DD/MM/YYYY     | DD/MM/YYYY      | DD/MM/YYYY | John Doe        |
-| Scenario 2      | DD/MM/YYYY     | DD/MM/YYYY      | DD/MM/YYYY | Jane Smith      |
-| Scenario 3      | DD/MM/YYYY     | DD/MM/YYYY      | DD/MM/YYYY | Alex Johnson    |
-| ...             | ...            | ...             | ...        | ...             |
+| Scenario 1      | 19.03.2024.    | 05.04.2024.     | 17.04.2024. | Karlo Mikec    |
+| Scenario       | DD/MM/YYYY     | DD/MM/YYYY      | DD/MM/YYYY | Jane Smith      |
+| Scenario       | DD/MM/YYYY     | DD/MM/YYYY      | DD/MM/YYYY | Alex Johnson    |
+| Scenario 8      | 21.03.2024.    | 7.04.2024.      | 17.04.2024. | Karlo Mikec    |
+| Scenario 9      | 22.03.2024.    | 8.04.2024.      | 17.04.2024. | Karlo Mikec    |
 
 ### Testno okruženje
 Minimalne specifikacije računala potrebne za provedbu testiranja Event Buddy aplikacije:
@@ -61,7 +62,15 @@ Od velike koristi je alat Accessibility Insigts koji služi za lociranje elemena
 ### Izvještavanje
 Za bilježenje napretka i trenutnog stanja provedenosti testiranja korišteni su sustavi za verzioniranje. Unutar GitHub repozitorija svi članovi su bili obaviješteni o napretku pojedinog člana koji je svoje promjene popratio commitovima i dodatnim tekstualnim opisima.Također korišten je Diskord za video sastanke, gdje smo jednom tjedno prikazali što je svaki pojedinac odradio, s kojim se problemima susreo te kako je koji problem riješio.
 ### Testni tim
+| Član tima     | Zaduženje         | Realizirano |
+|---------------|-------------------|-------------|
+| Karlo Mikec   | PO, član development tima, tester | Scenarij 1, Scenarij 8, Scenarij 9        |
+| Sebastijan Vinko| DEV, član development tima, tester  | [ ]         |
+| Dominik Josipović  | DEV, član development tima, tester        | [x]         |
+
+
 ### Kriteriji uspjeha
+Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet i ti testovi moraju proći i tu se očekuje prolaznost 100%. Testiranje nefunkcionalnih zahtjeva nije bio prioritet te se ovdje mogu očekivati padovi testova. 
 ## 3. Testovi
 ||Scenarij|
 |---|---|
@@ -423,42 +432,36 @@ Za bilježenje napretka i trenutnog stanja provedenosti testiranja korišteni su
 |Stvarni rezultat| Polje za dodavanje nove kategorije se zatvara i nova kategorija nije dodana na popis kategorija |
 |Status| Prošao |
 |ID| S09_C03 |
-|Opis| Spremanje popisa kategorija kao PDF |
-|Popis testnih koraka| 1. Korisnik se nalazi na zaslonu kategorije <br> 2. Korisnik pritisne na gumb "Spremi kao PDF" |
-|Očekivani rezultat| Kreira se PDF dokument sa popisom svih kreiranih kategorija |
-|Stvarni rezultat| Kreirao se PDF dokument sa kategorijama |
-|Status| Prošao |
-|ID| S09_C04 |
 |Opis| Pregled zahtjeva za novom kategorijom |
 |Popis testnih koraka| 1. Korisnik se nalazi na zaslonu kategorije <br> 2. Korisnik pritisne na gumb "Zahtjevi" |
 |Očekivani rezultat| Otvara se forma za pregled zahtjevima za novu kategoriju |
 |Stvarni rezultat| Otvorila se forma sa zahtjevima za kategoriju |
 |Status| Prošao |
-|ID| S09_C05 |
+|ID| S09_C04 |
 |Opis| Prihvaćanje zahtjeva za novom kategorijom |
 |Popis testnih koraka| 1. Korisnik se nalazi na zaslonu Zahtjev za kategoriju <br> 2. Korisnik odabere redak u tablici <br> 3. Korisnik pritisne gumb "Prihvati" |
 |Očekivani rezultat| Odabran zahtjev za kategoriju je prihvaćen i dodan u tablicu sa popisom svih kategorija |
 |Stvarni rezultat| Zahtjev je prihvaćen i više nije vidljiv u tablici zahtjeva za novu kategoriju |
 |Status| Prošao |
-|ID| S09_C06 |
+|ID| S09_C05 |
 |Opis| Odbijanje zahtjeva za novom kategorijom |
 |Popis testnih koraka| 1. Korisnik se nalazi na zaslonu Zahtjev za kategoriju <br> 2. Korisnik odabere redak u tablici <br> 3. Korisnik pritisne gumb "Odbaci" |
 |Očekivani rezultat| Odabran zahtjev za kategoriju je odbijen i uklonjen iz tablice zahtjeva za novu kategoriju |
 |Stvarni rezultat| Zahtjev je odbijen i više nije vidljiv u tablici |
 |Status| Prošao |
-|ID| S09_C07 |
+|ID| S09_C06 |
 |Opis| Izmjena podataka zahtjeva za novom kategorijom |
 |Popis testnih koraka| 1. Korisnik se nalazi na zaslonu Zahtjev za kategoriju <br> 2. Korisnik odabere redak u tablici <br> 3. Korisnik pritisne gumb "Izmijeni podatke" <br> 4. Korisnik mijenja naziv kategorije <br> 5. Korisnik pritisne gumb "Spremi"|
 |Očekivani rezultat| Izmijenjeni zahtjev za kategorijom je prihvaćen i vidljiv je u tablici sa popisom svih kategorija  |
 |Stvarni rezultat| Zahtjev je izmijenjen i prihvaćen |
 |Status| Prošao |
-|ID| S09_C08 |
+|ID| S09_C07 |
 |Opis| Odustajaje od izmjene podataka zahtjeva za novom kategorijom |
 |Popis testnih koraka| 1. Korisnik se nalazi na zaslonu Zahtjev za kategoriju <br> 2. Korisnik odabere redak u tablici <br> 3. Korisnik pritisne gumb "Izmijeni podatke" <br> 4. Korisnik mijenja naziv kategorije <br> 5. Korisnik pritisne gumb "Odustani"|
 |Očekivani rezultat| Odustalo se od izmjene zahtjeva za novom kategorijom i zahtjev se i dalje nalazi u tablici zahtjeva za novom kategorijom  |
 |Stvarni rezultat| Promjene izmjene su odbaćene i zahtjev se nalazi u tablici zahtjeva za novom kategorijom |
 |Status| Prošao |
-|ID| S09_C09 |
+|ID| S09_C08 |
 |Opis| Spremanje popisa zahtjeva za novom kategorijom kao PDF |
 |Popis testnih koraka| 1. Korisnik se nalazi na zaslonu Zahtjev za kategoriju <br> 2. Korisnik pritisne na gumb "Spremi kao PDF" |
 |Očekivani rezultat| Kreira se PDF dokument sa popisom svih kreiranih zahtjeva za novom kategorijom |
