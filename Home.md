@@ -1096,11 +1096,26 @@ Svi nedostaci automatskog testiranja provedeni su testiranjem u realnom vremenu 
 
 ||Testiranje kompatibilnosti|
 |---|---|
-|ID| TK_0X |
-|Opis| ... |
-|Preduvjeti| ... |
-|Popis testnih koraka| 1. abc <br> 2.def |
-|Očekivani rezultat| ... |
+|ID| TK_01 |
+|Opis| Windows OS kompatibilnost |
+|Preduvjeti| Aplikacija bi se trebala pokretati i izvršavati ispravno na Windows sustavima 8, 10 i 11. Operacijski sustavi trebaju biti ažurirani i aplikacija bi se trebala pokretati bez problema. Zamišljeno je da se aplikacija pokreće bez potrebe za dodatnim programima. |
+|Popis testnih koraka| 1. Pokrenite aplikaciju <br> 2. Koristite aplikaciju i njezine funkcionalnosti <br> 3. Nadzirajte rad aplikacije na pojedinom operacijskom sustavu i bilježite ukoliko se dešavaju neuobičajene radnje. |
+|Očekivani rezultat| Testirana aplikacija bi trebala biti kompatibilna s Windows operacijskim sustavima |
+|ID| TK_02 |
+|Opis| Kompatibilnost s mobilnom aplikacijom |
+|Preduvjeti| Korisnici koriste mobilnu aplikaciju te se rezultati korištenja mogu vidjeti tijekom upravljanja desktop aplikacije |
+|Popis testnih koraka| 1. Pokrenite aplikaciju <br> 2. Pregledavajte povremeno evidentirane događaje u sustavu <br> 3. Probajte upravljati sudionicima događaja te pratite što se dešava na mobilnoj aplikaciji <br> 4. Probajte dodavati ili uzeti uloge pojedinim korisnicima te pratite kako se radnje odražavaju na mobilnu aplikaciju |
+|Očekivani rezultat| Mobilna i desktop aplikacija bi trebale biti kompatibilne te raditi usklađeno |
+|ID| TK_03 |
+|Opis| Kompatibilnost s bazom podataka |
+|Preduvjeti| Aplikacija ima stalnu internetsku vezu te može komunicirati s bazom podataka |
+|Popis testnih koraka| 1. Pokrenite aplikaciju <br> 2. Trebali biste se uspješno prijaviti s podacima samo onim koji su spremljeni u bazi podataka <br> 3. Pratiti i osvježavati podatke koji se čitaju iz baze <br> 4. Ubacivati nove informacije i podatke u bazu podataka te pratiti promjene na aplikaciji <br> 5. Nadzirati podatke u bazi promjenom podataka na aplikaciji |
+|Očekivani rezultat| Baza podataka i aplikacija mogu uspješno komunicirati i mogu se vidjeti napravljene promjene |
+|ID| TK_04 |
+|Opis| Jezična kompatibilnost |
+|Preduvjeti| Aplikacija ima stalnu internetsku vezu te može komunicirati s bazom podataka |
+|Popis testnih koraka| 1. Pokrenite aplikaciju <br> 2. Prijavite se s korisničkim računom <br> 3. Otvorite profil <br> 4. Moguće je odabrati željeni podržani jezik sustava |
+|Očekivani rezultat| Odabirom jezika aplikacije cijela aplikacija mijenja jezik |
 
 ||Testiranje upotrebiljivosti|
 |---|---|
@@ -1174,10 +1189,28 @@ Svi nedostaci automatskog testiranja provedeni su testiranjem u realnom vremenu 
     <td>Status</td>
   </tr>
   <tr>
-    <td>TK_0X</td>
-    <td>OPIS</td>
-    <td>Test Testprezime</td>
-    <td>Prošao/Pao </td>
+    <td>TK_01</td>
+    <td>Windows OS kompatibilnost</td>
+    <td>Dominik Josipović</td>
+    <td>Prošao</td>
+  </tr>
+  <tr>
+    <td>TK_02</td>
+    <td>Kompatibilnost s mobilnom aplikacijom</td>
+    <td>Dominik Josipović</td>
+    <td>Prošao</td>
+  </tr>
+  <tr>
+    <td>TK_03</td>
+    <td>Kompatibilnost s bazom podataka</td>
+    <td>Dominik Josipović</td>
+    <td>Prošao</td>
+  </tr>
+  <tr>
+    <td>TK_04</td>
+    <td>Jezična kompatibilnost</td>
+    <td>Dominik Josipović</td>
+    <td>Prošao</td>
   </tr>
   <tr>
     <td colspan="4" align="center">Testiranje upotrebiljivosti</td>
@@ -1223,7 +1256,7 @@ Svi nedostaci automatskog testiranja provedeni su testiranjem u realnom vremenu 
   </tr>
 </table>
 
-#Zaključak
+# Zaključak
 Nakon svih provedenih testova, Event Buddy aplikacija uspješno je prošla testiranje. Testovi svih glavnih funkcionalnosti uspješno su izvršeni što nam je ujedno bio i primarni cilj. Jedan nefunkcionalni test je pao. Ne mogu se automatizirati svi dijelovi aplikacije zbog toga što je aplikacija dostupna i kao mobilna verzija i to je razlog zašto je provedeno manualno testiranje pojedinih dijelova. 
 
  
