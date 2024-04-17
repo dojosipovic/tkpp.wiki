@@ -715,6 +715,61 @@ Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet
 <table>
   <thead>
     <tr>
+      <td colspan="4" align="center">S05 - Obustavljanje i brisanje događaja</td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center">Testni slučajevi</td>
+    </tr>
+    <tr>
+      <td>ID</td>
+      <td>Opis</td>
+      <td>Testirano od</td>
+      <td>Status</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>S05-C01</td>
+      <td>Korisnik nije administrator</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S05-C02</td>
+      <td>Korisnik je administrator</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S05-C03</td>
+      <td>Korisnik obustavlja događaj koji nije odabran</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S05-C04</td>
+      <td>Korisnik obustavlja događaj koji nije obustavljen</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S05-C05</td>
+      <td>Korisnik briše događaj koji nije odabran</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S05-C06</td>
+      <td>Korisnik briše odabrani događaj</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
       <td colspan="4" align="center">S06 - Upravljanje korisnicima i zahtjevima</td>
     </tr>
     <tr>
