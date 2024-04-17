@@ -404,7 +404,7 @@ Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet
 |Stvarni rezultat| Jezik se je promijenio na svim formama|
 |Status| Prošao |
 
-|S09|Scenarij|
+|S09|Scenarij 9|
 |---|---|
 |Naslov| Upravljanje kategorijama |
 |Svrha| Omogućiti korisniku dodavanje nove kategorije događaja. Omogućti pregled zahtjeva za kategoriju, njegovu izmjenu ili prihvaćanje |
