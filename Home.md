@@ -732,11 +732,16 @@ Svi učesnici koji su sudjelovali u provedbi razvoja, testiranja i dokumentacije
 
 ||Testiranje upotrebiljivosti|
 |---|---|
-|ID| TU_0X |
-|Opis| ... |
-|Preduvjeti| ... |
-|Popis testnih koraka| 1. abc <br> 2.def |
-|Očekivani rezultat| ... |
+|ID| TU_01 |
+|Opis| Pomoć kod korištenja (F1) |
+|Preduvjeti| Korisnik se nalazi na formi po izboru |
+|Popis testnih koraka| 1. Otvoriti do sada neotvorenu formu <br> 2. Pristisnuti F1 <br> 3. Zabilježiti ako se otovori PDF <br> 4. Ponavljati korake od 1 do 3 sve dok ne prođemo cijelu aplikaciju |
+|Očekivani rezultat| Otvara se PDF na svim formama |
+|ID| TU_02 |
+|Opis| Pojavljivanje poruke o grešci  |
+|Preduvjeti| Korisnik se nalazi na formi po izboru |
+|Popis testnih koraka| 1. Izazvati poruku sa greškom kod unosa <br> 2. Provjeriti ako je poruka ispravna <br> 3. Ponavljati korake 1 i 2 za svaku grešku kod unosa <br> Izračunati ako se svugdje pojavljuje poruka <br> Izračunati koji je postotak pojavljivanja poruke o grešci |
+|Očekivani rezultat| Poruka bi se trebala nalaziti na najmanje 80% grešaka kod unosa |
 
 ||Testiranje sigurnosti|
 |---|---|
