@@ -153,7 +153,7 @@
 |ID| S0X_C12 |
 |Opis| Odustajanje od izmjena |
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Kliknuti na gumb "Odustani" |
-|Očekivani rezultat| Forma se zatvara, događaj ostaje nepromijenjen bez obzira na promijenjene datelje |
+|Očekivani rezultat| Forma se zatvara, događaj ostaje nepromijenjen bez obzira na promijenjene detalje |
 |Stvarni rezultat| Forma se zatvara |
 |Status| Prošao |
 
