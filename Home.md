@@ -1059,6 +1059,8 @@ U scenariju S05 nije istestirana funkcionalnost brisanja odabranog događaja iz 
 
 U scenariju S07 nije moguće automatizirati test izbacivanja i zabrane pristupa sudioniku, budući da izbacivanje sudionika i zabrana pristupa makiva sudionika s događaja, ali se sudionik može pridružiti ponovno preko mobilne aplikacije ukoliko je samo izbačen s događaja. Za testiranje ove funkcionalnosti potrebno je istovremeno koristiti dvije aplikacije te bi se tako znala prava uspješnost.
 
+U scenariju S09 nije napravljena automatizacija što se tiće zahtjeva za organizatora. Zahtjeve za organizatora šalju korisnici sa mobilne aplikacije. Da bi se ovo istestiralo svaki put bi trebali slati zahtjeve sa mobilne aplikacije koji bi bili vidljivi u desktop aplikaciji. Mobilna aplikacija nije tema ovog rada i zbog kompleksnosti i velike mogućnosti pada testa, ako novih zahtjeva nebi bilo u slučaju pokretanja testa testovi bi padali, iz tog razloga automatizacija ovog djela funkcionalnosti nije automatizirana.
+
 Svi nedostaci automatskog testiranja provedeni su testiranjem u realnom vremenu korištenja desktop aplikacije i mobilne aplikacije tijekom razvoja oba softvera.
 
 
