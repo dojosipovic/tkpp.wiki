@@ -10,6 +10,12 @@ Svi učesnici koji su sudjelovali u provedbi razvoja, testiranja i dokumentacije
 3. **Korisnik** - klijent za kojeg je rađena aplikacija prema zahtijevanim kriterijima i standardima
 ## 2. Pristup
 ### Koraci provedbe
+1. **Planiranje** - definiramo opseg cjelokupnog testiranja, postavljamo ciljeve i definiramo strategiju provedbe testiranja <br>
+2. **Priprema testnog okruženja** - priprema hardvera i svih softverskih alata koji su nam potrebni za provedbu testiranja, te priprema okruženja za provedbu testiranja <br>
+3. **Izrada plana i provedba testiranja** - dogovaramo plan kako će se testovi i sa kojim alatima provesti. Definiranje jasnih uputa što treba i kako treba iztestirati, te sama provedba testiranja prema unaprijed definiranim uputama. Bilježenje rezultata testiranja <br>
+4. **Analiza rezultata testiranja** - detaljna analiza rezultata testiranja. Sve pronađene greške se vizualno i pismeno dokumentiraju i prosljeđuju na doradu development timu <br>
+5. **Izrada dokumentacije** - sve provedene radnje i sakupljeni podaci se dokumentiraju. Raspisuju se scenariji provedbe testiranja, rezultati i testiranje se smatra završenim
+
 ### Raspored testiranja
 ### Testno okruženje
 ### Alati i tehnologije
