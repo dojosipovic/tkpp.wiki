@@ -734,7 +734,7 @@ Svi učesnici koji su sudjelovali u provedbi razvoja, testiranja i dokumentacije
 |ID| TU_02 |
 |Opis| Pojavljivanje poruke o grešci  |
 |Preduvjeti| Korisnik se nalazi na formi po izboru |
-|Popis testnih koraka| 1. Izazvati poruku sa greškom kod unosa <br> 2. Provjeriti ako je poruka ispravna <br> 3. Ponavljati korake 1 i 2 za svaku grešku kod unosa <br> Izračunati ako se svugdje pojavljuje poruka <br> Izračunati koji je postotak pojavljivanja poruke o grešci |
+|Popis testnih koraka| 1. Izazvati poruku sa greškom kod unosa <br> 2. Provjeriti ako je poruka ispravna <br> 3. Ponavljati korake 1 i 2 za svaku grešku kod unosa <br> 4. Izračunati ako se svugdje pojavljuje poruka <br> 5. Izračunati koji je postotak pojavljivanja poruke o grešci |
 |Očekivani rezultat| Poruka bi se trebala nalaziti na najmanje 80% grešaka kod unosa |
 
 ||Testiranje sigurnosti|
