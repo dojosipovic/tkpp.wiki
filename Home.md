@@ -1003,11 +1003,16 @@ Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet
 
 ||Testiranje sigurnosti|
 |---|---|
-|ID| TS_0X |
-|Opis| ... |
-|Preduvjeti| ... |
-|Popis testnih koraka| 1. abc <br> 2.def |
-|Očekivani rezultat| ... |
+|ID| TS_01 |
+|Opis| Brute-force attack |
+|Preduvjeti| - |
+|Popis testnih koraka| 1. Pokrenemo aplikaciju <br> 2. Unesi točno korisničko ime <br> 3. Unesi krivu lozinku <br> 4. Pritisni gumb prijavi se <br> 5. Ponovi ovo 4 puta |
+|Očekivani rezultat| Račun sa unesenim korisničkim imenom bi se trebao zaključati zbog prevelikog broja pokušaja unošenja krivih lozinki |
+|ID| TS_02 |
+|Opis| Jačina lozinke |
+|Preduvjeti| Prijavljeni ste u aplikaciju |
+|Popis testnih koraka| 1. Projavi se u aplikaciju <br> 2. Pozicioniraj se na profil <br> 3. Kreiraj novu lozinku sa 4 znaka ili bez znakova <br> 4. Pritisni gumb spremi |
+|Očekivani rezultat| Aplikacija bi trebala odbiti ovu promjenu i prikazati obavijest da je potrebno koristiti više znakova kod kreiranja nove lozinke |
 
 ## 4.1 Rezultati testiranja
 
