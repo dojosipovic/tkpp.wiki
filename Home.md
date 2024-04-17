@@ -581,6 +581,97 @@ Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet
 <table>
   <thead>
     <tr>
+      <td colspan="4" align="center">S03 - Izmjena podataka događaja</td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center">Testni slučajevi</td>
+    </tr>
+    <tr>
+      <td>ID</td>
+      <td>Opis</td>
+      <td>Testirano od</td>
+      <td>Status</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>S03-C01</td>
+      <td>Korisnik nije administrator</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S03-C02</td>
+      <td>Nije odabran događaj</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S03-C03</td>
+      <td>Odabran je događaj</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S03-C04</td>
+      <td>Naziv događaja je prazan</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S03-C05</td>
+      <td>Naziv događaja je prevelik</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S03-C06</td>
+      <td>Naziv događaja je dobre veličine</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S03-C07</td>
+      <td>Opis je prazan</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S03-C08</td>
+      <td>Mjesto je prazno</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S03-C09</td>
+      <td>Mjesto je prevelike duljine</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S03-C10</td>
+      <td>Mjesto je manje od 30 znakova</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S03-C11</td>
+      <td>Izmjena datuma i vremena</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S03-C12</td>
+      <td>Odustajanje od izmjena</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
       <td colspan="4" align="center">S04 - Nadziranje zajednice</td>
     </tr>
     <tr>
