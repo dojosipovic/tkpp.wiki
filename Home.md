@@ -843,6 +843,55 @@ Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet
 <table>
   <thead>
     <tr>
+      <td colspan="4" align="center">S07 - Upravljanje sudionicima događaja</td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center">Testni slučajevi</td>
+    </tr>
+    <tr>
+      <td>ID</td>
+      <td>Opis</td>
+      <td>Testirano od</td>
+      <td>Status</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>S07-C01</td>
+      <td>Prikaz sudionika neodabranog događaja</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S07-C02</td>
+      <td>Zabrana pristupa nad događajem koji nema sudionike</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S07-C03</td>
+      <td>Izbacivanje sudionika nad događajem koji nema sudionike</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S07-C04</td>
+      <td>Izbacivanje sudionika događaja</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S07-C05</td>
+      <td>Zabrana pristupa sudioniku događaja</td>
+      <td>Dominik Josipović</td>
+      <td>Prošao </td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
       <td colspan="4" align="center">S10 - Generiranje izvještaja</td>
     </tr>
     <tr>
