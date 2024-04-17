@@ -20,8 +20,10 @@ Svi učesnici koji su sudjelovali u provedbi razvoja, testiranja i dokumentacije
 | Naziv scenarija | Datum početka | Datum završetka | Rok        | Odgovorna osoba |
 |-----------------|----------------|-----------------|------------|-----------------|
 | Scenario 1      | 19.03.2024.    | 05.04.2024.     | 17.04.2024. | Karlo Mikec    |
-| Scenario       | DD/MM/YYYY     | DD/MM/YYYY      | DD/MM/YYYY | Jane Smith      |
-| Scenario       | DD/MM/YYYY     | DD/MM/YYYY      | DD/MM/YYYY | Alex Johnson    |
+| Scenario 2      | 03.04.2024.    | 17.04.2024.     | 17.04.2024. | Dominik Josipović      |
+| Scenario 3      | 10.04.2024.    | 17.04.2024.     | 17.04.2024. | Dominik Josipović    |
+| Scenario 5      | 13.04.2024.    | 17.04.2024.     | 17.04.2024. | Dominik Josipović    |
+| Scenario 7      | 15.04.2024.    | 17.04.2024.     | 17.04.2024. | Dominik Josipović    |
 | Scenario 8      | 21.03.2024.    | 7.04.2024.      | 17.04.2024. | Karlo Mikec    |
 | Scenario 9      | 22.03.2024.    | 8.04.2024.      | 17.04.2024. | Karlo Mikec    |
 
