@@ -66,8 +66,8 @@ Za bilježenje napretka i trenutnog stanja provedenosti testiranja korišteni su
 | Član tima     | Zaduženje         | Realizirano |
 |---------------|-------------------|-------------|
 | Karlo Mikec   | PO, član development tima, tester | Scenarij 1, Scenarij 8, Scenarij 9        |
-| Sebastijan Vinko| DEV, član development tima, tester  | [ ]         |
-| Dominik Josipović  | DEV, član development tima, tester        | [x]         |
+| Sebastijan Vinko| DEV, član development tima, tester  |  |
+| Dominik Josipović  | DEV, član development tima, tester        | Scenarij 2, Scenarij 3, Scenarij 5, Scenarij 7         |
 
 
 ### Kriteriji uspjeha
