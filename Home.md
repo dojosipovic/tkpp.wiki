@@ -164,7 +164,7 @@
 |Preduvjeti| Korisnik je prijavljen u sustav, nalazi se na glavnoj formi i ima pristup internetskoj vezi |
 ||**Testni slučajevi**|
 |ID| S04_C01 |
-|Opis| Korisnik pritisne gumb "Sakrij događaj" |
+|Opis| Korisnik otvara formu za sakrivanje događaja |
 |Popis testnih koraka| 1. Korisnik odabire događaj iz liste događaja <br> 2. Korisnik pritisne gumb "Sakrij događaj" |
 |Očekivani rezultat| Otvara se forma za sakrivanje odabranog događaja |
 |Stvarni rezultat| Otvara se forma za sakrivanje odabranog događaja |
