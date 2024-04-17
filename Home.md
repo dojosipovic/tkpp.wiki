@@ -496,3 +496,46 @@
     </tr>
   </tbody>
 </table>
+
+<table>
+  <thead>
+    <tr>
+      <td colspan="4" align="center">S04 - Nadziranje zajednice</td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center">Testni slučajevi</td>
+    </tr>
+    <tr>
+      <td>ID</td>
+      <td>Opis</td>
+      <td>Testirano od</td>
+      <td>Status</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>S04-C01</td>
+      <td>Korisnik otvara formu za sakrivanje događaja</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S04-C02</td>
+      <td>Korisnik odustaje od sakrivanja</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S04-C03</td>
+      <td>Korisnik sakriva događaj</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S04-C04</td>
+      <td>Korisnik makiva ulogu organizatora</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao</td>
+    </tr>
+  </tbody>
+</table>
