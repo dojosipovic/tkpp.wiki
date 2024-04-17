@@ -157,6 +157,37 @@
 |Stvarni rezultat| Forma se zatvara |
 |Status| Prošao |
 
+|S04|Scenarij 4|
+|---|---|
+|Naslov| Nadziranje zajednice |
+|Svrha| Sakrivanje događaja i makivanje uloge organizatora |
+|Preduvjeti| Korisnik je prijavljen u sustav, nalazi se na glavnoj formi i ima pristup internetskoj vezi |
+||**Testni slučajevi**|
+|ID| S04_C01 |
+|Opis| Korisnik pritisne gumb "Sakrij događaj" |
+|Popis testnih koraka| 1. Korisnik odabire događaj iz liste događaja <br> 2. Korisnik pritisne gumb "Sakrij događaj" |
+|Očekivani rezultat| Otvara se forma za sakrivanje odabranog događaja |
+|Stvarni rezultat| Otvara se forma za sakrivanje odabranog događaja |
+|Status| Prošao |
+|ID| S04_C02 |
+|Opis| Korisnik odustaje od sakrivanja |
+|Popis testnih koraka| 1. Korisnik odabire događaj iz liste događaja <br> 2. Korisnik pritisne gumb "Sakrij događaj" <br> 3. Korisnik pritisne gumb "Odustani od sakrivanja" |
+|Očekivani rezultat| Nalazimo se opet na glavnoj formi |
+|Stvarni rezultat| Nalazimo se opet na glavnoj formi |
+|Status| Prošao |
+|ID| S04_C03 |
+|Opis| Korisnik sakriva događaj |
+|Popis testnih koraka| 1. Korisnik odabire događaj iz liste događaja <br> 2. Korisnik pritisne gumb "Sakrij događaj" <br> 3. Korisnik pritisne gumb "Sakrij događaj sa slanjem upozorenja" |
+|Očekivani rezultat| Odabranom događaju se status promijeni u "Sakriven" |
+|Stvarni rezultat| Odabranom događaju se status promijenio u "Sakriven" |
+|Status| Prošao |
+|ID| S04_C04 |
+|Opis| Korisnik makiva ulogu organizatora |
+|Popis testnih koraka| 1. Korisnik odabire događaj iz liste događaja <br> 2. Korisnik pritisne gumb "Sakrij događaj" <br> 3. Korisnik pritisne gumb "Makni ulogu organizatora" |
+|Očekivani rezultat| Nalazimo se opet na glavnoj formi i organizatoru je maknuta uloga |
+|Stvarni rezultat| Nalazimo se opet na glavnoj formi i organizatoru je maknuta uloga |
+|Status| Prošao |
+
 |S0X|Scenarij X|
 |---|---|
 |Naslov| Obustavljanje i brisanje događaja |
