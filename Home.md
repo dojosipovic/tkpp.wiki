@@ -4,6 +4,10 @@
 Testiranje aplikacije ključan je korak u razvoju softvera kako bi se osiguralo da aplkacija radi ispravno i zadovoljava sve korisničke zahtjeve. Provedba testiranja aplikacije stavlja fokus na ispitivanje funkcionalnosti aplikacije kako bi bili sigurni da aplikacija radi kako je predviđeno. Ovaj korak uključuje testiranje svih funkcija i scenarija koji su definirani u zahtjevima i specifikacijama. Prema tome, sistemsko testiranje provjerava kako je aplikacija integrirana s ostalim sustavima s kojima komunicira. Na ovaj način imamo uvid u  probleme kao što su inkompatibilnost, neispravnost integracije ili nedostaci kod izvođenja performansi. Nadalje, automatizirano testiranje koristi alate i izrađene skripte za izvođenje testova i znatno je brže od ručnog testiranja. Od velikog značaja je jer ubrzava proces testiranja, osigurava dosljednost rezultata i smanjuje ljudske pogreške. Za kraj, nefunkcionalno testiranje fokusira se na aspekte koji nisu direktno vezani za njene funkcionalnosti poput performansi, skalabilnosti, sigurnosti i pristupačnosti. Osigurava da aplikacija zadovoljava nefunkcionalne zahtjeve i standarde. Izrada testnog plana ključna je komponenta procesa testiranja. Testni plan definira strategiju i pristup testiranju, raspored testiranja, resurse koji su potrebni za provedbu testiranja, metode testiranja i kriterije prihvatljivosti. Testni plan osigurava da se testiranje provede sustavno i temeljito prije isporuke samog proizvoda.
 ### Opseg
 ### Dionici
+Svi učesnici koji su sudjelovali u provedbi razvoja, testiranja i dokumentacije testnih podataka: <br>
+1. **Development tim** - odgovoran za razvoj aplikacije i njenih funkcionalnosti <br>
+2. **QA tim** - odgovoran za provedbu testnih scenarija i ispitivanje kvalitete aplikacije <br>
+3. **Korisnik** - klijent za kojeg je rađena aplikacija prema zahtijevanim kriterijima i standardima
 ## 2. Pristup
 ### Koraci provedbe
 ### Raspored testiranja
