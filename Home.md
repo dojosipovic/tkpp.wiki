@@ -59,6 +59,7 @@ Od velike koristi je alat Accessibility Insigts koji služi za lociranje elemena
 * **Pokrivenost funkcionalnosti** - metrika mjeri postotak funkcionalnosti aplikacije koje su pokrivene testovima. Visoka pokrivenost funkcionalnosti osigurava da su svi dijelovi aplikacije testirani, što smanjuje rizik od neotkrivenih grešaka
 
 ### Izvještavanje
+Za bilježenje napretka i trenutnog stanja provedenosti testiranja korišteni su sustavi za verzioniranje. Unutar GitHub repozitorija svi članovi su bili obaviješteni o napretku pojedinog člana koji je svoje promjene popratio commitovima i dodatnim tekstualnim opisima.Također korišten je Diskord za video sastanke, gdje smo jednom tjedno prikazali što je svaki pojedinac odradio, s kojim se problemima susreo te kako je koji problem riješio.
 ### Testni tim
 ### Kriteriji uspjeha
 ## 3. Testovi
