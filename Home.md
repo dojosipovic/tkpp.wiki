@@ -701,11 +701,26 @@ Svi učesnici koji su sudjelovali u provedbi razvoja, testiranja i dokumentacije
 ## 4. Nefunkcionalna testiranja
 ||Testiranje performansi|
 |---|---|
-|ID| TP_0X |
-|Opis| ... |
-|Preduvjeti| ... |
-|Popis testnih koraka| 1. abc <br> 2.def |
-|Očekivani rezultat| ... |
+|ID| TP_01 |
+|Opis|  Pokretanje aplikacije |
+|Preduvjeti| Korisnik je u normalnom radnom okruženju |
+|Popis testnih koraka| 1. Pokrenuti aplikaciju koristeći EventyBuddy.exe <br> 2. Pokrenuti štopericu nakon uključivanja <br> 3. Čekati da se pokrene aplikacija i kad se pokrene zastaviti štopericu <br> 4. Zabilježiti vrijeme <br> 5. Ugasiti aplikaciju <br> 6. Ponoviti korake od 1 do 5 10 puta <br> 7. Izračunati prosječnu vrijednost   |
+|Očekivani rezultat| Aplikacija se nebi smjela pokretati duže od jedne sekunde |
+|ID| TP_02 |
+|Opis| Prijavljivanje u aplikaciju |
+|Preduvjeti| Korisnik se nalazi na formi za prijavu i ima pristup internetu |
+|Popis testnih koraka| 0. Pokrenuti aplikaciju <br> 1. Unjeti svoje podatke <br> 2. Pokrenuti štopericu nakon pritiska na gumb "Prijavi se" <br> 3. Čekati da se učita glavna forma i kad se učita zastaviti štopericu <br> 4. Zabilježiti vrijeme <br> 5. Ugasiti aplikaciju <br> 6. Ponoviti korake od 0 do 5 10 puta <br> 7. Izračunati prosječnu vrijednost |
+|Očekivani rezultat| Prijava nebi smjela trajati duže od sekunde i pol |
+|ID| TP_03 |
+|Opis| Generiranje izvještaja |
+|Preduvjeti| Korisnik se nalazi na glavnoj formi |
+|Popis testnih koraka| 1. Pritisnuti na gumb "Spremi kao PDF" <br> 2. Pokrenuti štopericu nakon pritiska na gumb "Spremi kao PDF" <br> 3. Čekati da se generira PDF i kad se generira zastaviti štopericu <br> 4. Zabilježiti vrijeme <br> 5. Ponoviti korake od 1 do 4 10 puta <br> 6. Izračunati prosječnu vrijednost |
+|Očekivani rezultat| Prijava nebi smjela trajati duže od dvije sekunde |
+|ID| TP_04 |
+|Opis| Pretraživanje događaja |
+|Preduvjeti| Korisnik se nalazi na glavnoj formi |
+|Popis testnih koraka| 1. Proizvoljno odabrati filtere <br> 2. Pokrenuti štopericu nakon pritiska na gumb "Pretraži" <br> 3. Čekati da se prikažu događaji i kad se prikažu zastaviti štopericu <br> 4. Zabilježiti vrijeme <br> 5. Ponoviti korake od 1 do 4 10 puta <br> 6. Izračunati prosječnu vrijednost |
+|Očekivani rezultat| Prijava nebi smjela trajati duže od 3 sekunde |
 
 ||Testiranje kompatibilnosti|
 |---|---|
