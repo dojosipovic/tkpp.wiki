@@ -428,46 +428,46 @@
 |Preduvjeti| Korisnik je prijavljen u sustav, nalazi se na glavnoj formi i ima pristup internetskoj vezi |
 ||**Testni slučajevi**|
 |ID| S10_C01 |
-|Opis| Korisnik sprema nefiltriranu tablicu događaja u pdf |
+|Opis| Korisnik sprema nefiltriranu tablicu događaja u PDF |
 |Popis testnih koraka| 1. Korisnik pritisne gumb "Spremi kao PDF"|
-|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
-|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u PDF na računalo |
+|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u PDF na računalo |
 |Status| Prošao |
 |ID| S10_C02 |
-|Opis| Korisnik sprema filtriranu tablicu događaja u pdf |
+|Opis| Korisnik sprema filtriranu tablicu događaja u PDF |
 |Popis testnih koraka| 1. Korisnik filtrira tablicu po želji <br> 2. Korisnik pritisne gumb "Spremi kao PDF" |
-|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
-|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u PDF na računalo |
+|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u PDF na računalo |
 |Status| Prošao |
 |ID| S10_C03 |
-|Opis| Korisnik sprema sudionike događaja u pdf |
+|Opis| Korisnik sprema sudionike događaja u PDF |
 |Popis testnih koraka| 1. Korisnik odabire događaj sa popisa <br> 2. Korisnik pritisne gumb "Sudionici" <br> 3. Korisnik pritisne gumb "Spremi kao PDF" |
-|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
-|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u PDF na računalo |
+|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u PDF na računalo |
 |Status| Prošao |
 |ID| S10_C04 |
-|Opis| Korisnik sprema kategorija u pdf |
+|Opis| Korisnik sprema kategorija u PDF |
 |Popis testnih koraka| 1. Korisnik pritisne gumb "Kategorije" <br> 2. Korisnik pritisne gumb "Spremi kao PDF" |
-|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
-|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u PDF na računalo |
+|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u PDF na računalo |
 |Status| Prošao |
 |ID| S10_C05 |
-|Opis| Korisnik sprema zahtjeve za kategoriju u pdf |
+|Opis| Korisnik sprema zahtjeve za kategoriju u PDF |
 |Popis testnih koraka| 1. Korisnik pritisne gumb "Kategorije" <br> 2. Korisnik pritisne gumb "Zahtjevi" <br> 3. Korisnik pritisne gumb "Spremi kao PDF" |
-|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
-|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u PDF na računalo |
+|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u PDF na računalo |
 |Status| Prošao |
 |ID| S10_C06 |
-|Opis| Korisnik sprema korisnike u pdf |
+|Opis| Korisnik sprema korisnike u PDF |
 |Popis testnih koraka| 1. Korisnik pritisne gumb "Korisnici" <br> 2. Korisnik pritisne gumb "Spremi kao PDF" iznad tablice korisnika |
-|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
-|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u PDF na računalo |
+|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u PDF na računalo |
 |Status| Prošao |
 |ID| S10_C07 |
-|Opis| Korisnik sprema zahtjeve za organizatora u pdf |
+|Opis| Korisnik sprema zahtjeve za organizatora u PDF |
 |Popis testnih koraka| 1. Korisnik pritisne gumb "Korisnici" <br> 2. Korisnik pritisne gumb "Spremi kao PDF" iznad tablice zahtjeva za organizatora |
-|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
-|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
+|Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u PDF na računalo |
+|Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u PDF na računalo |
 |Status| Prošao |
 
 ## 3.1 Rezultati testiranja
@@ -536,6 +536,140 @@
       <td>Korisnik makiva ulogu organizatora</td>
       <td>Sebastijan Vinko</td>
       <td>Prošao</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <td colspan="4" align="center">S06 - Upravljanje korisnicima i zahtjevima</td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center">Testni slučajevi</td>
+    </tr>
+    <tr>
+      <td>ID</td>
+      <td>Opis</td>
+      <td>Testirano od</td>
+      <td>Status</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>S06-C01</td>
+      <td>Korisnik vidi tablice sa korisnicima i zahtjevima</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S06-C02</td>
+      <td>Otvaranje forme za uređivanje korisnika</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S06-C03</td>
+      <td>Zatvaranje forme za uređivanje korisnika</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S06-C04</td>
+      <td>Korisnik sprema podatke bez novih podataka</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S06-C05</td>
+      <td>Korisnik mijenja korisniku ulogu organizatora</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S06-C06</td>
+      <td>Korisnik mijenja korisniku ulogu moderatora</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S06-C07</td>
+      <td>Korisnik mijenja korisniku ulogu moderatora i organizatora</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S06-C08</td>
+      <td>Korisnik odbija zahtjeva za organizatora</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S06-C09</td>
+      <td>Korisnik prihvaća zahtjeva za organizatora</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <td colspan="4" align="center">S10 - Generiranje izvještaja</td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center">Testni slučajevi</td>
+    </tr>
+    <tr>
+      <td>ID</td>
+      <td>Opis</td>
+      <td>Testirano od</td>
+      <td>Status</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>S10-C01</td>
+      <td>Korisnik sprema nefiltriranu tablicu događaja u PDF</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S10-C02</td>
+      <td>Korisnik sprema filtriranu tablicu događaja u PDF</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S10-C03</td>
+      <td>Korisnik sprema sudionike događaja u PDF</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S10-C04</td>
+      <td>Korisnik sprema kategorija u PDF</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S10-C05</td>
+      <td>Korisnik sprema zahtjeve za kategoriju u PDF</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S10-C06</td>
+      <td>Korisnik sprema korisnike u PDF</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S10-C07</td>
+      <td>Korisnik sprema zahtjeve za organizatora u PDF</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
     </tr>
   </tbody>
 </table>
