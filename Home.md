@@ -23,10 +23,13 @@ Svi učesnici koji su sudjelovali u provedbi razvoja, testiranja i dokumentacije
 | Scenario 1      | 19.03.2024.    | 05.04.2024.     | 17.04.2024. | Karlo Mikec    |
 | Scenario 2      | 03.04.2024.    | 17.04.2024.     | 17.04.2024. | Dominik Josipović      |
 | Scenario 3      | 10.04.2024.    | 17.04.2024.     | 17.04.2024. | Dominik Josipović    |
+| Scenario 4      | 14.04.2024.    | 17.04.2024.     | 17.04.2024. | Sebastijan Vinko |
 | Scenario 5      | 13.04.2024.    | 17.04.2024.     | 17.04.2024. | Dominik Josipović    |
+| Scenario 6      | 14.04.2024.    | 17.04.2024.     | 17.04.2024. | Sebastijan Vinko |
 | Scenario 7      | 15.04.2024.    | 17.04.2024.     | 17.04.2024. | Dominik Josipović    |
 | Scenario 8      | 21.03.2024.    | 7.04.2024.      | 17.04.2024. | Karlo Mikec    |
 | Scenario 9      | 22.03.2024.    | 8.04.2024.      | 17.04.2024. | Karlo Mikec    |
+| Scenario 10      | 14.04.2024.    | 17.04.2024.      | 17.04.2024. | Sebastijan Vinko |
 
 ### Testno okruženje
 Minimalne specifikacije računala potrebne za provedbu testiranja Event Buddy aplikacije:
@@ -69,7 +72,7 @@ Za bilježenje napretka i trenutnog stanja provedenosti testiranja korišteni su
 | Član tima     | Zaduženje         | Realizirano |
 |---------------|-------------------|-------------|
 | Karlo Mikec   | PO, član development tima, tester | Scenarij 1, Scenarij 8, Scenarij 9        |
-| Sebastijan Vinko| DEV, član development tima, tester  |  |
+| Sebastijan Vinko| DEV, član development tima, tester  | Scenarij 4, Scenarij 6, Scenarij 10 |
 | Dominik Josipović  | DEV, član development tima, tester        | Scenarij 2, Scenarij 3, Scenarij 5, Scenarij 7         |
 
 
@@ -1056,7 +1059,7 @@ U scenariju S05 nije istestirana funkcionalnost brisanja odabranog događaja iz 
 
 U scenariju S07 nije moguće automatizirati test izbacivanja i zabrane pristupa sudioniku, budući da izbacivanje sudionika i zabrana pristupa makiva sudionika s događaja, ali se sudionik može pridružiti ponovno preko mobilne aplikacije ukoliko je samo izbačen s događaja. Za testiranje ove funkcionalnosti potrebno je istovremeno koristiti dvije aplikacije te bi se tako znala prava uspješnost.
 
-Svi nedostaci automatskog testiranja provedeni su testiranjem u realnom vremenu korištenja dekstop aplikacije i mobilne aplikacije tijekom razvoja oba softvera.
+Svi nedostaci automatskog testiranja provedeni su testiranjem u realnom vremenu korištenja desktop aplikacije i mobilne aplikacije tijekom razvoja oba softvera.
 
 
 ## 4. Nefunkcionalna testiranja
