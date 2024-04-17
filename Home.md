@@ -40,6 +40,7 @@ Minimalne specifikacije računala potrebne za provedbu testiranja Event Buddy ap
 * potrebno je instalirati WinAppDriver (U postavkama Privacy & security > For developers > Developer Mode postaviti na ON)
 * unutar Visual Studia dodati nuget paket Appium.WebDriver
 * instalirati Accessibility Insights alat za lociranje elemenata grafičkog sučelja
+* potrebno je postaviti Windows na hrvatski jezik kako bi automatizirano testiranje bilo uspješno
 
 Sve ove korake potrebno je zadovoljiti kako bi svi članovi tima imali jednake predispozicije i mogli zajedno raditi na projektnom zadatku. S obzirom na timski rad koriste se alati za verzioniranje programskog koda i napisanih testova.
 
