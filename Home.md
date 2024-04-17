@@ -508,32 +508,7 @@ Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet
 <table>
   <thead>
     <tr>
-      <td colspan="4" align="center">S0X - NAZIV</td>
-    </tr>
-    <tr>
-      <td colspan="4" align="center">Testni slučajevi</td>
-    </tr>
-    <tr>
-      <td>ID</td>
-      <td>Opis</td>
-      <td>Testirano od</td>
-      <td>Status</td>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>S0X-C0X</td>
-      <td>OPIS</td>
-      <td>Test Testprezime</td>
-      <td>Prošao </td>
-    </tr>
-  </tbody>
-</table>
-
-<table>
-  <thead>
-    <tr>
-      <td colspan="4" align="center">S0X - NAZIV</td>
+      <td colspan="4" align="center">S01 - Upravljanje korisničkim računom</td>
     </tr>
     <tr>
       <td colspan="4" align="center">Testni slučajevi</td>
@@ -916,66 +891,6 @@ Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet
   </tbody>
 </table>
 
-<table>
-  <thead>
-    <tr>
-      <td colspan="4" align="center">S10 - Generiranje izvještaja</td>
-    </tr>
-    <tr>
-      <td colspan="4" align="center">Testni slučajevi</td>
-    </tr>
-    <tr>
-      <td>ID</td>
-      <td>Opis</td>
-      <td>Testirano od</td>
-      <td>Status</td>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>S10-C01</td>
-      <td>Korisnik sprema nefiltriranu tablicu događaja u PDF</td>
-      <td>Sebastijan Vinko</td>
-      <td>Prošao </td>
-    </tr>
-    <tr>
-      <td>S10-C02</td>
-      <td>Korisnik sprema filtriranu tablicu događaja u PDF</td>
-      <td>Sebastijan Vinko</td>
-      <td>Prošao </td>
-    </tr>
-    <tr>
-      <td>S10-C03</td>
-      <td>Korisnik sprema sudionike događaja u PDF</td>
-      <td>Sebastijan Vinko</td>
-      <td>Prošao </td>
-    </tr>
-    <tr>
-      <td>S10-C04</td>
-      <td>Korisnik sprema kategorija u PDF</td>
-      <td>Sebastijan Vinko</td>
-      <td>Prošao </td>
-    </tr>
-    <tr>
-      <td>S10-C05</td>
-      <td>Korisnik sprema zahtjeve za kategoriju u PDF</td>
-      <td>Sebastijan Vinko</td>
-      <td>Prošao </td>
-    </tr>
-    <tr>
-      <td>S10-C06</td>
-      <td>Korisnik sprema korisnike u PDF</td>
-      <td>Sebastijan Vinko</td>
-      <td>Prošao </td>
-    </tr>
-    <tr>
-      <td>S10-C07</td>
-      <td>Korisnik sprema zahtjeve za organizatora u PDF</td>
-      <td>Sebastijan Vinko</td>
-      <td>Prošao </td>
-    </tr>
-  </tbody>
-</table>
 
 <table>
   <thead>
@@ -1068,6 +983,68 @@ Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet
     </tr>
   </tbody>
 </table>
+
+<table>
+  <thead>
+    <tr>
+      <td colspan="4" align="center">S10 - Generiranje izvještaja</td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center">Testni slučajevi</td>
+    </tr>
+    <tr>
+      <td>ID</td>
+      <td>Opis</td>
+      <td>Testirano od</td>
+      <td>Status</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>S10-C01</td>
+      <td>Korisnik sprema nefiltriranu tablicu događaja u PDF</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S10-C02</td>
+      <td>Korisnik sprema filtriranu tablicu događaja u PDF</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S10-C03</td>
+      <td>Korisnik sprema sudionike događaja u PDF</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S10-C04</td>
+      <td>Korisnik sprema kategorija u PDF</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S10-C05</td>
+      <td>Korisnik sprema zahtjeve za kategoriju u PDF</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S10-C06</td>
+      <td>Korisnik sprema korisnike u PDF</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+    <tr>
+      <td>S10-C07</td>
+      <td>Korisnik sprema zahtjeve za organizatora u PDF</td>
+      <td>Sebastijan Vinko</td>
+      <td>Prošao </td>
+    </tr>
+  </tbody>
+</table>
+
 
 
 # Automatizirano testiranje
