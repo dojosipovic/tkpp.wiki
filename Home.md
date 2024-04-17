@@ -673,3 +673,11 @@
     </tr>
   </tbody>
 </table>
+
+
+
+
+
+
+
+## 4. Nefunkcionalna testiranja
