@@ -25,6 +25,23 @@ Svi učesnici koji su sudjelovali u provedbi razvoja, testiranja i dokumentacije
 | ...             | ...            | ...             | ...        | ...             |
 
 ### Testno okruženje
+Minimalne specifikacije računala potrebne za provedbu testiranja Event Buddy aplikacije:
+
+* **Operativni sustav**  - Windows 10 ili novije
+* **Procesor** - intel Core i5
+* **RAM** - minimalno 4 GB, za veće projekte preporuka 8 GB
+* **Pohrana** - minmalno 256 GB SSD
+* **Grafička** - integrirana grafička kartica
+
+Što se tiće programskih alata, potrebno je obratiti pažnju na sljedeće:
+* Visual studio alat sa .Net Framework (verzija 4.8)
+* SpecFlow proširenje Visual Studia
+* potrebno je instalirati WinAppDriver (U postavkama Privacy & security > For developers > Developer Mode postaviti na ON)
+* unutar Visual Studia dodati nuget paket Appium.WebDriver
+* instalirati Accessibility Insights alat za lociranje elemenata grafičkog sučelja
+
+Sve ove korake potrebno je zadovoljiti kako bi svi članovi tima imali jednake predispozicije i mogli zajedno raditi na projektnom zadatku. S obzirom na timski rad koriste se alati za verzioniranje programskog koda i napisanih testova.
+
 ### Alati i tehnologije
 ### Metrike
 ### Izvještavanje
