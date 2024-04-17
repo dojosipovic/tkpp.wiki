@@ -73,18 +73,6 @@ Za bilježenje napretka i trenutnog stanja provedenosti testiranja korišteni su
 ### Kriteriji uspjeha
 Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet i ti testovi moraju proći i tu se očekuje prolaznost 100%. Testiranje nefunkcionalnih zahtjeva nije bio prioritet te se ovdje mogu očekivati padovi testova. 
 ## 3. Testovi
-||Scenarij|
-|---|---|
-|Naslov| ... |
-|Svrha| ... |
-|Preduvjeti| ... |
-||Testni slučajevi|
-|ID| S01_C01 |
-|Opis| ... |
-|Popis testnih koraka| 1. abc <br> 2.def |
-|Očekivani rezultat| ... |
-|Stvarni rezultat| ... |
-|Status| Pao/prošao |
 
 |S01|Scenarij 1|
 |---|---|
@@ -108,109 +96,109 @@ Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet
 
 
 
-|S0X|Scenarij X|
+|S02|Scenarij 2|
 |---|---|
 |Naslov| Filtriranje i pretraživanje događaja |
 |Svrha| Prikazuju se događaji filtrirani prema zadanim kriterijima |
 |Preduvjeti| Korisnik je prijavljen u sustav, nalazi se na glavnoj formi i ima pristup internetskoj vezi |
 ||**Testni slučajevi**|
-|ID| S0X_C01 |
+|ID| S02_C01 |
 |Opis| Korisnik pritisne gumb "Pretraži" |
 |Popis testnih koraka| 1. Korisnik NE unosi nikakve parametre <br> 2. U polje za datum bi se trebao nalaziti današnji datum <br> 3. Korisnik pristisne gumb "Pretraži" |
 |Očekivani rezultat| Izlistani su svi događaji koji započinju na današnji datum ili kasnije |
 |Stvarni rezultat| Prikazani su događaji filtrirani prema unešenom datumu |
 |Status| Prošao |
-|ID| S0X_C02 |
+|ID| S02_C02 |
 |Opis| Korisnik pretražuje događaj prema nazivu i datumu i vremenu |
 |Popis testnih koraka| 1. Korisnik unosi pojam u tražilicu <br> 2. U polje za datum odabire od kojeg datuma želi vidjeti događaje <br> 3. U polje za vrijeme unosi vrijeme početka događaja <br> 4. Korisnik pristisne gumb "Pretraži" |
 |Očekivani rezultat| Izlistani događaji započinju na današnji datum ili kasnije i sadrže ključni pojam u nazivu |
 |Stvarni rezultat| Prikazani su događaji filtrirani prema unešenom datumu i nazivu |
 |Status| Prošao |
-|ID| S0X_C03 |
+|ID| S02_C03 |
 |Opis| Korisnik pretražuje događaj prema mjestu održavanja |
 |Popis testnih koraka| 1. U polje za datum odabire od kojeg datuma želi vidjeti <br> 2. Korisnik upisuje pojam prema kojem se filtriraju događaji <br> 3. Korisnik pristisne gumb "Pretraži" <br> 4. Korisnik odabire mjesto održavanja u padajućem izborniku |
 |Očekivani rezultat| Izlistani događaji započinju na današnji datum ili kasnije i sadrže ključni pojam u nazivu te imaju odabrano mjesto održavanja |
 |Stvarni rezultat| Prikazani su događaji filtrirani prema unešenom datumu, nazivu i mjestu održavanja |
 |Status| Prošao |
-|ID| S0X_C04 |
+|ID| S02_C04 |
 |Opis| Osvježavanje događaja |
 |Popis testnih koraka| 1. Korisnik filtrira događaja po svojoj volji <br> 2. Korisnik pritisne gumb "Osvježi" |
 |Očekivani rezultat| Kriteriji filtriranja se zanemaruju i pokazuju se svi događaji u sustavu |
 |Stvarni rezultat| Prikazani su svi događaji u sustavu |
 |Status| Prošao |
 
-|S0X|Scenarij X|
+|S03|Scenarij 3|
 |---|---|
 |Naslov| Izmjena podataka događaja |
 |Svrha| Osigurati pravilnu izmjenu podataka događaja |
 |Preduvjeti| Korisnik je prijavljen u sustav, nalazi se na glavnoj formi i ima pristup internetskoj vezi |
 ||**Testni slučajevi**|
-|ID| S0X_C01 |
+|ID| S03_C01 |
 |Opis| Korisnik nije administrator |
 |Popis testnih koraka| 1. Korisnik ne može kliknuti na gumb "Izmijeni podatke" |
 |Očekivani rezultat| Korisnik ne može vidjeti gumb "Izmjeni podatke" |
 |Stvarni rezultat| Korisniku nije prikazan gumb "Izmjeni podatke" |
 |Status| Prošao |
-|ID| S0X_C02 |
+|ID| S03_C02 |
 |Opis| Nije odabran događaj |
 |Popis testnih koraka| 1. Filtrirati događaje da se ne prikazuje niti jedan <br> 2. Kliknuti na gumb "Izmjeni podatke" |
 |Očekivani rezultat| Prikazuje se upozorenje da nije odabran niti jedan događaj - "Morate odabrati događaj" |
 |Stvarni rezultat| Prikazuje se upozorenje |
-|ID| S0X_C03 |
+|ID| S03_C03 |
 |Opis| Odabran je događaj |
 |Popis testnih koraka| 1. Odabrati događaj u sustavu <br> 2. Kliknuti na gumb "Izmjeni podatke" |
 |Očekivani rezultat| Otvara se forma s nazivom događaja na kojoj se izmjenjuju podaci |
 |Stvarni rezultat| Otvara se forma |
 |Status| Prošao |
-|ID| S0X_C04 |
+|ID| S03_C04 |
 |Opis| Naziv događaja je prazan |
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Izbrisati naziv događaja <br> 4. Kliknuti na gumb "Spremi" |
 |Očekivani rezultat| Prikazuje se upozorenje da naziv ne smije biti prazan |
 |Stvarni rezultat| Prikazuje se upozorenje |
 |Status| Prošao |
-|ID| S0X_C05 |
+|ID| S03_C05 |
 |Opis| Naziv događaja je prevelik |
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Upisati naziv događaja dulji od 25 znakova <br> 4. Kliknuti na gumb "Spremi" |
 |Očekivani rezultat| Prikazuje se upozorenje da naziv ne smije biti dulji od 25 znakova|
 |Stvarni rezultat| Prikazuje se upozorenje |
 |Status| Prošao |
-|ID| S0X_C06 |
+|ID| S03_C06 |
 |Opis| Naziv događaja je dobre veličine|
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Upisati naziv događaja koji nije dulji od 25 znakova <br> 4. Kliknuti na gumb "Spremi" |
 |Očekivani rezultat| Forma se zatvara i naziv događaja u sustavu je promijenjen |
 |Stvarni rezultat| Naziv događaja u sustavu je promijenjen |
 |Status| Prošao |
-|ID| S0X_C07 |
+|ID| S03_C07 |
 |Opis| Opis je prazan|
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Obrisati opis događaja <br> 4. Kliknuti na gumb "Spremi" |
 |Očekivani rezultat| Prikazuje se upozorenje da opis ne smije biti prazan |
 |Stvarni rezultat| Prikazuje se upozorenje |
 |Status| Prošao |
-|ID| S0X_C08 |
+|ID| S03_C08 |
 |Opis| Mjesto je prazno|
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Obrisati mjesto događaja <br> 4. Kliknuti na gumb "Spremi" |
 |Očekivani rezultat| Prikazuje se upozorenje da mjesto ne smije biti prazno |
 |Stvarni rezultat| Prikazuje se upozorenje |
 |Status| Prošao |
-|ID| S0X_C09 |
+|ID| S03_C09 |
 |Opis| Mjesto je prevelike duljine |
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. U mjesto napisati više od 30 znakova <br> 4. Kliknuti na gumb "Spremi" |
 |Očekivani rezultat| Prikazuje se upozorenje da mjesto ne smije biti dulje od 30 znakova|
 |Stvarni rezultat| Prikazuje se upozorenje |
 |Status| Prošao |
-|ID| S0X_C10 |
+|ID| S03_C10 |
 |Opis| Mjesto je manje od 30 znakova|
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. U mjesto ne napisati više od 30 znakova <br> 4. Kliknuti na gumb "Spremi" |
 |Očekivani rezultat| Forma se zatvara i događaj je ažuriran |
 |Stvarni rezultat| Forma se zatvara |
 |Status| Prošao |
-|ID| S0X_C11 |
+|ID| S03_C11 |
 |Opis| Izmjena datuma i vremena |
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. odabrati bilo koji datum <br> 4. Upisati bilo koje vrijeme <br> 5. Kliknuti na gumb "Spremi" |
 |Očekivani rezultat| Nakon unosa neispravnog vremena, automatski se popravlja, forma se zatvara i događaj se ažurira |
 |Stvarni rezultat| Forma se zatvara |
 |Status| Prošao |
-|ID| S0X_C12 |
+|ID| S03_C12 |
 |Opis| Odustajanje od izmjena |
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Kliknuti na gumb "Odustani" |
 |Očekivani rezultat| Forma se zatvara, događaj ostaje nepromijenjen bez obzira na promijenjene detalje |
@@ -248,49 +236,49 @@ Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet
 |Stvarni rezultat| Nalazimo se opet na glavnoj formi i organizatoru je maknuta uloga |
 |Status| Prošao |
 
-|S0X|Scenarij X|
+|S05|Scenarij 5|
 |---|---|
 |Naslov| Obustavljanje i brisanje događaja |
 |Svrha| Omogućiti moderatorima i administratorima sustava obustavljanje korisničkih događaja i omogućiti administratorima brisanje željenih događaja iz baze podataka |
 |Preduvjeti| Korisnik je prijavljen u sustav, nalazi se na glavnoj formi i ima pristup internetskoj vezi |
 ||**Testni slučajevi**|
-|ID| S0X_C01 |
+|ID| S05_C01 |
 |Opis| Korisnik nije administrator |
 |Popis testnih koraka| 1. Korisnik ne može kliknuti na gumb "Obriši" <br> 2. Korisnik vidi gumb "Obustavi" |
 |Očekivani rezultat| Korisnik ne može vidjeti gumb "Obriši", ali vidi gumb "Obustavi" |
 |Stvarni rezultat| Korisniku nije prikazan gumb "Obriši", ali vidi gumb "Obustavi" |
 |Status| Prošao |
-|ID| S0X_C02 |
+|ID| S05_C02 |
 |Opis| Korisnik je administrator |
 |Popis testnih koraka| 1. Korisnik može kliknuti na gumb "Obriši" <br> 2. Korisnik vidi gumb "Obustavi" |
 |Očekivani rezultat| Korisnik može vidjeti gumb "Obriši" i "Obustavi" |
 |Stvarni rezultat| Korisniku su prikazani gumb "Obriši" i "Obustavi" |
 |Status| Prošao |
-|ID| S0X_C03 |
+|ID| S05_C03 |
 |Opis| Korisnik obustavlja događaj koji nije odabran |
 |Popis testnih koraka| 1. Korisnik filtrira događaje tako da nije prikazan niti jedan događaj <br> 2. Korisnik odabire gumb "Obustavi" |
 |Očekivani rezultat| Prikazuje se upozorenje kako nije odabran događaj |
 |Stvarni rezultat| Prikazuje se upozorenje |
 |Status| Prošao |
-|ID| S0X_C04 |
+|ID| S05_C04 |
 |Opis| Korisnik obustavlja događaj koji nije obustavljen |
 |Popis testnih koraka| 1. Korisnik odabire događaj koji nema status "obustavljen" <br> 2. Korisnik odabire gumb "Obustavi" <br> 3. Korisnik potvrđuje radnju |
 |Očekivani rezultat| Događaj ima status "Obustavljen" |
 |Stvarni rezultat| Događaj ima status "Obustavljen" |
 |Status| Prošao |
-|ID| S0X_C04 |
+|ID| S05_C04 |
 |Opis| Korisnik obustavlja događaj koji je obustavljen |
 |Popis testnih koraka| 1. Korisnik odabire događaj koji ima status "obustavljen" <br> 2. Korisnik odabire gumb "Obustavi" <br> 3. Korisnik potvrđuje radnju |
 |Očekivani rezultat| Prikazuje se greška |
 |Stvarni rezultat| Prikazuje se greška |
 |Status| Prošao |
-|ID| S0X_C05 |
+|ID| S05_C05 |
 |Opis| Korisnik briše događaj koji nije odabran |
 |Popis testnih koraka| 1. Korisnik filtrira događaje tako da nije prikazan niti jedan događaj <br> 2. Korisnik odabire gumb "Obriši" |
 |Očekivani rezultat| Prikazuje se greška |
 |Stvarni rezultat| Prikazuje se greška |
 |Status| Prošao |
-|ID| S0X_C06 |
+|ID| S05_C06 |
 |Opis| Korisnik briše odabrani događaj |
 |Popis testnih koraka| 1. Korisnik odabire željeni događaj <br> 2. Korisnik odabire gumb "Obriši" <br> 3. Korisnik potvrđuje radnju |
 |Očekivani rezultat| Događaj više ne postoji |
@@ -358,44 +346,44 @@ Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet
 |Stvarni rezultat| Odabranom zahtjevu se promijeni stupac "prihvacen" u označeno |
 |Status| Prošao |
 
-|S0X|Scenarij X|
+|S07|Scenarij 7|
 |---|---|
 |Naslov| Upravljanje sudionicima događaja |
 |Svrha| Omogućiti moderatorima i administratorima manipulaciju sudionika određenog događaja |
 |Preduvjeti| Korisnik je prijavljen u sustav, nalazi se na glavnoj formi i ima pristup internetskoj vezi |
 ||**Testni slučajevi**|
-|ID| S0X_C01 |
+|ID| S07_C01 |
 |Opis| Prikaz sudionika neodabranog događaja |
 |Popis testnih koraka| 1. Korisnik filtrira događaje tako da se ne prikazuje niti jedan događaj <br> 2. Korisnik klikne gumb "Sudionici" |
 |Očekivani rezultat| Ne otvara se forma sa sudioncima |
 |Stvarni rezultat| Ne otvara se forma sa sudioncima |
 |Status| Prošao |
-|ID| S0X_C02 |
+|ID| S07_C02 |
 |Opis| Zabrana pristupa nad događajem koji nema sudionike |
 |Popis testnih koraka| 1. Korisnik odabire događaj koji nema sudionike <br> 2. Korisnik klikne gumb "Sudionici" <br> 3. Korisnik odabire gumb "Zabrani pristup" |
 |Očekivani rezultat| Prikazuje se greška |
 |Stvarni rezultat| Prikazuje se greška |
 |Status| Prošao |
-|ID| S0X_C03 |
+|ID| S07_C03 |
 |Opis| Izbacivanje sudionika nad događajem koji nema sudionike |
 |Popis testnih koraka| 1. Korisnik odabire događaj koji nema sudionike <br> 2. Korisnik klikne gumb "Sudionici" <br> 3. Korisnik odabire gumb "Izbaci" |
 |Očekivani rezultat| Prikazuje se greška |
 |Stvarni rezultat| Prikazuje se greška |
 |Status| Prošao |
-|ID| S0X_C04 |
+|ID| S07_C04 |
 |Opis| Izbacivanje sudionika događaja |
 |Popis testnih koraka| 1. Korisnik odabire događaj koji ima sudionike <br> 2. Korisnik klikne gumb "Sudionici" <br> 3. Korisnik odabire gumb "Izbaci" <br> 4. Korisnik potvrđuje radnju |
 |Očekivani rezultat| Korisnik se više ne nalazi na popisu sudionika |
 |Stvarni rezultat| Korisnik se više ne nalazi na popisu sudionika |
 |Status| Prošao |
-|ID| S0X_C05 |
+|ID| S07_C05 |
 |Opis| Zabrana pristupa sudioniku događaja |
 |Popis testnih koraka| 1. Korisnik odabire događaj koji ima sudionike <br> 2. Korisnik klikne gumb "Sudionici" <br> 3. Korisnik odabire gumb "Zabrani pristup" <br> 4. Korisnik potvrđuje radnju |
 |Očekivani rezultat| Korisnik se više ne nalazi na popisu sudionika |
 |Stvarni rezultat| Korisnik se više ne nalazi na popisu sudionika |
 |Status| Prošao |
 
-|S08|Scenarij X|
+|S08|Scenarij 8|
 |---|---|
 |Naslov| Moogućnost izmjene teme aplikacije (tamna/sjetla) i jezika (hrvatski/engleski) |
 |Svrha| Osigurati korisniku mogućnost vizualne prilagodbe izgleda aplikacije promjenom teme i mogućnost promjene jezika aplikacije  |
