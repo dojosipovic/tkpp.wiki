@@ -1070,8 +1070,16 @@ Kod provedbe testiranja glavni dijelovi funkcionalni zahtjeva imali su prioritet
 </table>
 
 
+# Automatizirano testiranje
+U scenariju S02 koji se tiče filtriranja i pretraživanja događaja mogući su nedostaci što automatsko testiranje radi samo ukoliko je Windows sustav podešen na hrvatski jezik budući da Windows Forms automatski prilagođava unos datuma i vremena prema lokacijskim postavkama. U testovima se kontekst datuma i vremena izvlači na način kako je prikazano na prozoru te u tom trenutku dolazi do problema parsiranja ukoliko je jezik postavljen na neki drugi.
 
+U scenariju S03 automatsko testiranje ne obuhvaća testiranje pohranjivanja događaja s validno izmijenjenim podacima. Konkretno se tiče datuma i vremena iz istog razloga koji je naveden za scenarij S02 u kojem je problem postavljen jezik sustava i prikaz datuma i vremena.
 
+U scenariju S05 nije istestirana funkcionalnost brisanja odabranog događaja iz razloga što se ostali testovi temelje na pohranjenim događajima u bazi podataka te bi višestrukim izvršavanjem testova brisanja događaja poremetili uspješnost izvršavanja ostalih. Također bi i brisanje događaja u nekom trenutku palo ukoliko bi se obrisali svi događaji iz sustava.
+
+U scenariju S07 nije moguće automatizirati test izbacivanja i zabrane pristupa sudioniku, budući da izbacivanje sudionika i zabrana pristupa makiva sudionika s događaja, ali se sudionik može pridružiti ponovno preko mobilne aplikacije ukoliko je samo izbačen s događaja. Za testiranje ove funkcionalnosti potrebno je istovremeno koristiti dvije aplikacije te bi se tako znala prava uspješnost.
+
+Svi nedostaci automatskog testiranja provedeni su testiranjem u realnom vremenu korištenja dekstop aplikacije i mobilne aplikacije tijekom razvoja oba softvera.
 
 
 ## 4. Nefunkcionalna testiranja
