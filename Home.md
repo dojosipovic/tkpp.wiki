@@ -1210,9 +1210,15 @@ Svi nedostaci automatskog testiranja provedeni su testiranjem u realnom vremenu 
     <td>Status</td>
   </tr>
   <tr>
-    <td>TS_0X</td>
-    <td>OPIS</td>
-    <td>Test Testprezime</td>
-    <td>Prošao/Pao </td>
+    <td>TS_01</td>
+    <td>Brute-force attack</td>
+    <td>Karlo Mikec</td>
+    <td>Pao </td>
+  </tr>
+    <tr>
+    <td>TS_02</td>
+    <td>Jačina lozinke</td>
+    <td>Karlo Mikec</td>
+    <td>Prošao </td>
   </tr>
 </table>
