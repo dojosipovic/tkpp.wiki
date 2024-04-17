@@ -224,12 +224,6 @@ Svi učesnici koji su sudjelovali u provedbi razvoja, testiranja i dokumentacije
 |Očekivani rezultat| Korisnik može vidjeti gumb "Obriši" i "Obustavi" |
 |Stvarni rezultat| Korisniku su prikazani gumb "Obriši" i "Obustavi" |
 |Status| Prošao |
-|ID| S0X_C02 |
-|Opis| Korisnik obustavlja događaj koji nije odabran |
-|Popis testnih koraka| 1. Korisnik filtrira događaje tako da nije prikazan niti jedan događaj <br> 2. Korisnik odabire gumb "Obustavi" |
-|Očekivani rezultat| Prikazuje se upozorenje kako nije odabran događaj |
-|Stvarni rezultat| Prikazuje se upozorenje |
-|Status| Prošao |
 |ID| S0X_C03 |
 |Opis| Korisnik obustavlja događaj koji nije odabran |
 |Popis testnih koraka| 1. Korisnik filtrira događaje tako da nije prikazan niti jedan događaj <br> 2. Korisnik odabire gumb "Obustavi" |
