@@ -469,3 +469,30 @@
 |Očekivani rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
 |Stvarni rezultat| Otvara se prozoričić koji govori o stanju spremanja i zatim se spremi tablica u pdf na računalo |
 |Status| Prošao |
+
+## 3.1 Rezultati testiranja
+
+<table>
+  <thead>
+    <tr>
+      <td colspan="4" align="center">S0X - NAZIV</td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center">Testni slučajevi</td>
+    </tr>
+    <tr>
+      <td>ID</td>
+      <td>Opis</td>
+      <td>Testirano od</td>
+      <td>Status</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>S0X-C0X</td>
+      <td>OPIS</td>
+      <td>Test Testprezime</td>
+      <td>Prošao </td>
+    </tr>
+  </tbody>
+</table>
