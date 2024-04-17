@@ -748,64 +748,88 @@ Svi učesnici koji su sudjelovali u provedbi razvoja, testiranja i dokumentacije
 ## 4.1 Rezultati testiranja
 
 <table>
-    <tr>
-      <td colspan="4" align="center">Testiranje performansi</td>
-    </tr>
-    <tr>
-      <td>ID</td>
-      <td>Opis</td>
-      <td>Testirano od</td>
-      <td>Status</td>
-    </tr>
-    <tr>
-      <td>TP_0X</td>
-      <td>OPIS</td>
-      <td>Test Testprezime</td>
-      <td>Prošao/Pao </td>
-    </tr>
-    <tr>
-      <td colspan="4" align="center">Testiranje kompatibilnosti</td>
-    </tr>
-    <tr>
-      <td>ID</td>
-      <td>Opis</td>
-      <td>Testirano od</td>
-      <td>Status</td>
-    </tr>
-    <tr>
-      <td>TK_0X</td>
-      <td>OPIS</td>
-      <td>Test Testprezime</td>
-      <td>Prošao/Pao </td>
-    </tr>
-    <tr>
-      <td colspan="4" align="center">Testiranje upotrebiljivosti</td>
-    </tr>
-    <tr>
-      <td>ID</td>
-      <td>Opis</td>
-      <td>Testirano od</td>
-      <td>Status</td>
-    </tr>
-    <tr>
-      <td>TU_0X</td>
-      <td>OPIS</td>
-      <td>Test Testprezime</td>
-      <td>Prošao/Pao </td>
-    </tr>
-    <tr>
-      <td colspan="4" align="center">Testiranje sigurnosti</td>
-    </tr>
-    <tr>
-      <td>ID</td>
-      <td>Opis</td>
-      <td>Testirano od</td>
-      <td>Status</td>
-    </tr>
-    <tr>
-      <td>TS_0X</td>
-      <td>OPIS</td>
-      <td>Test Testprezime</td>
-      <td>Prošao/Pao </td>
-    </tr>
+  <tr>
+    <td colspan="4" align="center">Testiranje performansi</td>
+  </tr>
+  <tr>
+    <td>ID</td>
+    <td>Opis</td>
+    <td>Testirano od</td>
+    <td>Status</td>
+  </tr>
+  <tr>
+    <td>TP_01</td>
+    <td>Pokretanje aplikacije</td>
+    <td>Sebastijan Vinko</td>
+    <td>Prošao</td>
+  </tr>
+  <tr>
+    <td>TP_02</td>
+    <td>Prijavljivanje u aplikaciju</td>
+    <td>Sebastijan Vinko</td>
+    <td>Prošao</td>
+  </tr>
+  <tr>
+    <td>TP_03</td>
+    <td>Generiranje izvještaja</td>
+    <td>Sebastijan Vinko</td>
+    <td>Prošao</td>
+  </tr>
+  <tr>
+    <td>TP_04</td>
+    <td>Pretraživanje događaja</td>
+    <td>Sebastijan Vinko</td>
+    <td>Prošao</td>
+  </tr>
+  <tr>
+    <td colspan="4" align="center">Testiranje kompatibilnosti</td>
+  </tr>
+  <tr>
+    <td>ID</td>
+    <td>Opis</td>
+    <td>Testirano od</td>
+    <td>Status</td>
+  </tr>
+  <tr>
+    <td>TK_0X</td>
+    <td>OPIS</td>
+    <td>Test Testprezime</td>
+    <td>Prošao/Pao </td>
+  </tr>
+  <tr>
+    <td colspan="4" align="center">Testiranje upotrebiljivosti</td>
+  </tr>
+  <tr>
+    <td>ID</td>
+    <td>Opis</td>
+    <td>Testirano od</td>
+    <td>Status</td>
+  </tr>
+  <tr>
+    <td>TU_01</td>
+    <td>Pomoć kod korištenja (F1)</td>
+    <td>Sebastijan Vinko</td>
+    <td>Prošao</td>
+  </tr>
+  <tr>
+    <td>TU_02</td>
+    <td>Pojavljivanje poruke o grešci</td>
+    <td>Sebastijan Vinko</td>
+    <td>Prošao</td>
+  </tr>
+  <tr>
+    <td colspan="4" align="center">Testiranje sigurnosti</td>
+  </tr>
+  <tr>
+    <td>ID</td>
+    <td>Opis</td>
+    <td>Testirano od</td>
+    <td>Status</td>
+  </tr>
+  <tr>
+    <td>TS_0X</td>
+    <td>OPIS</td>
+    <td>Test Testprezime</td>
+    <td>Prošao/Pao </td>
+  </tr>
 </table>
