@@ -71,9 +71,9 @@ Za bilježenje napretka i trenutnog stanja provedenosti testiranja korišteni su
 ### Testni tim
 | Član tima     | Zaduženje         | Realizirano |
 |---------------|-------------------|-------------|
-| Karlo Mikec   | PO, član development tima, tester | Scenarij 1, Scenarij 8, Scenarij 9        |
-| Sebastijan Vinko| DEV, član development tima, tester  | Scenarij 4, Scenarij 6, Scenarij 10 |
-| Dominik Josipović  | DEV, član development tima, tester        | Scenarij 2, Scenarij 3, Scenarij 5, Scenarij 7         |
+| Karlo Mikec   | PO, član development tima, tester | Scenarij 1, Scenarij 8, Scenarij 9, Testiranje sigurnosti |
+| Sebastijan Vinko| DEV, član development tima, tester  | Scenarij 4, Scenarij 6, Scenarij 10, Testiranje performansi, Testiranje upotrebiljivosti |
+| Dominik Josipović  | DEV, član development tima, tester        | Scenarij 2, Scenarij 3, Scenarij 5, Scenarij 7, Testiranje kompatibilnosti |
 
 
 ### Kriteriji uspjeha
