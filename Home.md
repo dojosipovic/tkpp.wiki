@@ -118,7 +118,7 @@
 |Opis| Naziv događaja je dobre veličine|
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Upisati naziv događaja koji nije dulji od 25 znakova <br> 4. Kliknuti na gumb "Spremi" |
 |Očekivani rezultat| Forma se zatvara i naziv događaja u sustavu je promijenjen |
-|Stvarni rezultat| Prikazuje se upozorenje |
+|Stvarni rezultat| Naziv događaja u sustavu je promijenjen |
 |Status| Prošao |
 |ID| S0X_C07 |
 |Opis| Opis je prazan|
@@ -127,36 +127,30 @@
 |Stvarni rezultat| Prikazuje se upozorenje |
 |Status| Prošao |
 |ID| S0X_C08 |
-|Opis| Opis je prazan|
-|Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Obrisati opis događaja <br> 4. Kliknuti na gumb "Spremi" |
-|Očekivani rezultat| Prikazuje se upozorenje da opis ne smije biti prazan |
-|Stvarni rezultat| Prikazuje se upozorenje |
-|Status| Prošao |
-|ID| S0X_C09 |
 |Opis| Mjesto je prazno|
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Obrisati mjesto događaja <br> 4. Kliknuti na gumb "Spremi" |
 |Očekivani rezultat| Prikazuje se upozorenje da mjesto ne smije biti prazno |
 |Stvarni rezultat| Prikazuje se upozorenje |
 |Status| Prošao |
-|ID| S0X_C10 |
+|ID| S0X_C09 |
 |Opis| Mjesto je prevelike duljine |
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. U mjesto napisati više od 30 znakova <br> 4. Kliknuti na gumb "Spremi" |
 |Očekivani rezultat| Prikazuje se upozorenje da mjesto ne smije biti dulje od 30 znakova|
 |Stvarni rezultat| Prikazuje se upozorenje |
 |Status| Prošao |
-|ID| S0X_C11 |
+|ID| S0X_C10 |
 |Opis| Mjesto je manje od 30 znakova|
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. U mjesto ne napisati više od 30 znakova <br> 4. Kliknuti na gumb "Spremi" |
 |Očekivani rezultat| Forma se zatvara i događaj je ažuriran |
 |Stvarni rezultat| Forma se zatvara |
 |Status| Prošao |
-|ID| S0X_C12 |
+|ID| S0X_C11 |
 |Opis| Izmjena datuma i vremena |
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. odabrati bilo koji datum <br> 4. Upisati bilo koje vrijeme <br> 5. Kliknuti na gumb "Spremi" |
 |Očekivani rezultat| Nakon unosa neispravnog vremena, automatski se popravlja, forma se zatvara i događaj se ažurira |
 |Stvarni rezultat| Forma se zatvara |
 |Status| Prošao |
-|ID| S0X_C13 |
+|ID| S0X_C12 |
 |Opis| Odustajanje od izmjena |
 |Popis testnih koraka| 1. Odabrati događaj <br> 2. Kliknuti na gumb "Izmjeni podatke" <br> 3. Kliknuti na gumb "Odustani" |
 |Očekivani rezultat| Forma se zatvara, događaj ostaje nepromijenjen bez obzira na promijenjene datelje |
