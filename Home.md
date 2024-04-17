@@ -17,6 +17,13 @@ Svi učesnici koji su sudjelovali u provedbi razvoja, testiranja i dokumentacije
 5. **Izrada dokumentacije** - sve provedene radnje i sakupljeni podaci se dokumentiraju. Raspisuju se scenariji provedbe testiranja, rezultati i testiranje se smatra završenim
 
 ### Raspored testiranja
+| Naziv scenarija | Datum početka | Datum završetka | Rok        | Odgovorna osoba |
+|-----------------|----------------|-----------------|------------|-----------------|
+| Scenario 1      | DD/MM/YYYY     | DD/MM/YYYY      | DD/MM/YYYY | John Doe        |
+| Scenario 2      | DD/MM/YYYY     | DD/MM/YYYY      | DD/MM/YYYY | Jane Smith      |
+| Scenario 3      | DD/MM/YYYY     | DD/MM/YYYY      | DD/MM/YYYY | Alex Johnson    |
+| ...             | ...            | ...             | ...        | ...             |
+
 ### Testno okruženje
 ### Alati i tehnologije
 ### Metrike
