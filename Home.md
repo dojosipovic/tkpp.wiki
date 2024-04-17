@@ -681,3 +681,99 @@
 
 
 ## 4. Nefunkcionalna testiranja
+||Testiranje performansi|
+|---|---|
+|ID| TP_0X |
+|Opis| ... |
+|Preduvjeti| ... |
+|Popis testnih koraka| 1. abc <br> 2.def |
+|Očekivani rezultat| ... |
+
+||Testiranje kompatibilnosti|
+|---|---|
+|ID| TK_0X |
+|Opis| ... |
+|Preduvjeti| ... |
+|Popis testnih koraka| 1. abc <br> 2.def |
+|Očekivani rezultat| ... |
+
+||Testiranje upotrebiljivosti|
+|---|---|
+|ID| TU_0X |
+|Opis| ... |
+|Preduvjeti| ... |
+|Popis testnih koraka| 1. abc <br> 2.def |
+|Očekivani rezultat| ... |
+
+||Testiranje sigurnosti|
+|---|---|
+|ID| TS_0X |
+|Opis| ... |
+|Preduvjeti| ... |
+|Popis testnih koraka| 1. abc <br> 2.def |
+|Očekivani rezultat| ... |
+
+## 4.1 Rezultati testiranja
+
+<table>
+    <tr>
+      <td colspan="4" align="center">Testiranje performansi</td>
+    </tr>
+    <tr>
+      <td>ID</td>
+      <td>Opis</td>
+      <td>Testirano od</td>
+      <td>Status</td>
+    </tr>
+    <tr>
+      <td>TP_0X</td>
+      <td>OPIS</td>
+      <td>Test Testprezime</td>
+      <td>Prošao/Pao </td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center">Testiranje kompatibilnosti</td>
+    </tr>
+    <tr>
+      <td>ID</td>
+      <td>Opis</td>
+      <td>Testirano od</td>
+      <td>Status</td>
+    </tr>
+    <tr>
+      <td>TK_0X</td>
+      <td>OPIS</td>
+      <td>Test Testprezime</td>
+      <td>Prošao/Pao </td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center">Testiranje upotrebiljivosti</td>
+    </tr>
+    <tr>
+      <td>ID</td>
+      <td>Opis</td>
+      <td>Testirano od</td>
+      <td>Status</td>
+    </tr>
+    <tr>
+      <td>TU_0X</td>
+      <td>OPIS</td>
+      <td>Test Testprezime</td>
+      <td>Prošao/Pao </td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center">Testiranje sigurnosti</td>
+    </tr>
+    <tr>
+      <td>ID</td>
+      <td>Opis</td>
+      <td>Testirano od</td>
+      <td>Status</td>
+    </tr>
+    <tr>
+      <td>TS_0X</td>
+      <td>OPIS</td>
+      <td>Test Testprezime</td>
+      <td>Prošao/Pao </td>
+    </tr>
+</table>
