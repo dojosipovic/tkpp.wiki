@@ -1055,11 +1055,17 @@ U scenariju S02 koji se tiče filtriranja i pretraživanja događaja mogući su 
 
 U scenariju S03 automatsko testiranje ne obuhvaća testiranje pohranjivanja događaja s validno izmijenjenim podacima. Konkretno se tiče datuma i vremena iz istog razloga koji je naveden za scenarij S02 u kojem je problem postavljen jezik sustava i prikaz datuma i vremena.
 
+U scenariju S04 nije provedena automatizacija makivanje uloge organizatora zbog toga što je potrebno "skakati" po 4 formama. I dodatno na formi za korisnike ne pišu njihove uloge nego se nalaze kod uređivanja, a nisam mogao pronaći kako se iščita boja pozadine gumba. Jer sam ja napravio tako da je ako je odabrani korisnik organizator da je pozadina gumba iznad gumba za promjenu određene uloge ili zelena ako ima ulogu ili crvena ako nema ulogu.
+
 U scenariju S05 nije istestirana funkcionalnost brisanja odabranog događaja iz razloga što se ostali testovi temelje na pohranjenim događajima u bazi podataka te bi višestrukim izvršavanjem testova brisanja događaja poremetili uspješnost izvršavanja ostalih. Također bi i brisanje događaja u nekom trenutku palo ukoliko bi se obrisali svi događaji iz sustava.
+
+U scenariju S06 nije provedena automatizacija za prihvaćanje zahtjeva. Nije napravljena zbog razloga što dok se ona prihvati se ne makne iz liste nego se promjeni prihvaćen bit sa 0 na 1 to jest označi se kao prihvaćeno. Ideja je kad se korisnik sa prihvaćenim zahtjevom prijavi na mobilnu aplikaciju i tamo dobi poruku da mu je prihvaćen zahtjev i uz to se zatim briše zahtjev iz baze.
 
 U scenariju S07 nije moguće automatizirati test izbacivanja i zabrane pristupa sudioniku, budući da izbacivanje sudionika i zabrana pristupa makiva sudionika s događaja, ali se sudionik može pridružiti ponovno preko mobilne aplikacije ukoliko je samo izbačen s događaja. Za testiranje ove funkcionalnosti potrebno je istovremeno koristiti dvije aplikacije te bi se tako znala prava uspješnost.
 
 U scenariju S09 nije napravljena automatizacija što se tiće zahtjeva za organizatora. Zahtjeve za organizatora šalju korisnici sa mobilne aplikacije. Da bi se ovo istestiralo svaki put bi trebali slati zahtjeve sa mobilne aplikacije koji bi bili vidljivi u desktop aplikaciji. Mobilna aplikacija nije tema ovog rada i zbog kompleksnosti i velike mogućnosti pada testa, ako novih zahtjeva nebi bilo u slučaju pokretanja testa testovi bi padali, iz tog razloga automatizacija ovog djela funkcionalnosti nije automatizirana.
+
+U scenariju S10 nije provedena automatizacija iz razloga što nema smisla provesti automatizaciju do pritiska gumba. Pritisak gumba prođe, ali teško je realizirati da se dinamički otvori kreiran PDF i da se on zatim pretražuje kako bi se utvrdilo da je dobro kreiran. Mogao bi se PDF potvrditi da je ispravan ako je osoba koja piše da ga je kreirala da je ona zapravo i prijavljena u aplikaciju.
 
 Svi nedostaci automatskog testiranja provedeni su testiranjem u realnom vremenu korištenja desktop aplikacije i mobilne aplikacije tijekom razvoja oba softvera.
 
