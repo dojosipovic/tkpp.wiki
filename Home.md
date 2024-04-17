@@ -1257,6 +1257,7 @@ Svi nedostaci automatskog testiranja provedeni su testiranjem u realnom vremenu 
 </table>
 
 # Zaključak
-Nakon svih provedenih testova, Event Buddy aplikacija uspješno je prošla testiranje. Testovi svih glavnih funkcionalnosti uspješno su izvršeni što nam je ujedno bio i primarni cilj. Jedan nefunkcionalni test je pao. Ne mogu se automatizirati svi dijelovi aplikacije zbog toga što je aplikacija dostupna i kao mobilna verzija i to je razlog zašto je provedeno manualno testiranje pojedinih dijelova. 
+
+Nakon svih provedenih testova, možemo reći da je Event Buddy aplikacija uspješno prošla testiranje. Testovi svih glavnih funkcionalnosti uspješno su izvršeni što nam je ujedno bio i primarni cilj. Jedan nefunkcionalni test je pao, ne mogu se automatizirati svi dijelovi aplikacije zbog toga što je aplikacija dostupna i kao mobilna verzija i to je razlog zašto je provedeno manualno testiranje pojedinih dijelova. Potrebno je poraditi na sigurnosti aplikacije i uvesti dodatnu zaštitu korisničkog računa od brute-force napada. Pošto se radi o sigurnosti korisničkog računa aplikacija će biti vraćena development timu kako bi ugradili zaštitu od spomenutog napada prije isporuke aplikacije krajnjem korisniku.
 
  
