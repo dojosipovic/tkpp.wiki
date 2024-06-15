@@ -63,3 +63,15 @@ Copilot je odlično izgenerirao kod za servis za dodavanje događaja kao i testn
 ![Screenshot_13](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/e146b475-cdad-487e-9e49-1905668bf334)
 ![Screenshot_14](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/d34c1477-ec61-4d56-9f1c-2a60eec25f5b)
 
+
+Osim što je ChatGPT napisao kod za dodavanje događaja u bazu, davao je i dobre ideje novih funkcionalnosti koje su bile prekomplicirane za implementirati. Predložio je funkcionalnost personaliziranog prikaza događaja. Nakon što sam predložio funkcionalnost dodavanja događaja odmah je predložio podatke koji bi se morali spremati u bazu.
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/398b3cc8-d70c-41ae-8772-ecaee41f1007)
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/540abafc-0d1d-4138-b4a6-08665fa0cdb9)
+
+
+ChatGPT je izgenerirao ideje za provođenje testova gdje je predložio neke testne slučajeve za testiranje funkcionalnosti. Svi testovi koji su napravljeni za funkcionalnost dodavanja događaja preuzeti su s ChatGPT-a.
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/ed74554f-c181-4edd-a598-1aba2489878f)
+
+_Autor: Dominik Josipović_
