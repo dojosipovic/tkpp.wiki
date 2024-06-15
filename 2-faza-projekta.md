@@ -25,6 +25,12 @@ Ciklomatska složenost metoda klase `frmEventDetails` ne prelazi vrijednost 3 š
 
 _Autor: Dominik Josipović_
 
+### frmParticipants
+![Screenshot_5](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/bb3c4831-909f-4825-b51a-4a2765847660)
+Ciklomatska složenost koda metoda je u redu, vrijednost ne prelazi granicu od 5. Razina nasljeđivanja klase nije do programera budući da se radi o .NET klasi za formu. Indeks održivosti je iznad 20 za svaku metodu što je u redu. Povezanost klasa je u redu, ističu se metode `RefreshGUI()` i `InitializeComponent()` kojima je vrijednost povezanosti veći od 20. Razlog tomu je što metoda `RefreshGUI()` sadrži linije koda koje skrivaju dijelove tablice u prikazu sudionika, prilagođavaju tablični prikaz ovisno o temi koja je izabrana i učitava prijevode korisnika. Većina metoda se pridržava gornje granice od 25 linija koda dok metoda `RefreshGUI()` ima daleko veći broj linija koda jer sadrži kod koji radi više stvari odjednom. Klasa ima 234 linije koda što je u redu budući da metoda `InitializeComponent()` ima 82 linije koda što ne ovisi o programeru.
+
+_Autor: Dominik Josipović_
+
 # Jedinično testiranje
 ![Screenshot_9](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/ee6ce9e4-c191-4069-b13e-6fb0c05fa49a)
 
