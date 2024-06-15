@@ -5,14 +5,19 @@
 ![Screenshot_1](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/037d6f19-d2df-4526-a94f-31d9b2ea457d)
 Ciklomatska složenost `EventRepository` klase je u redu budući da vrijednosti kompleksnosti svake metode ne prijelazi vrijednost 3. Apstraktna klasa Repository ne prijelazi vrijednost 2. Razina povezanosti klasa ne prelazi vrijednost 9. Na metodama povezanosti su velike jer se koriste generirane klase LinQ-a te je neke stvari potrebno obraditi kako bi se pročitali svi potrebni podaci iz baze podataka. Kod klase `Repository` metoda koja se ističe je `GetAll()` jer koristi upit. Niti jedna od klasa ne prelazi granicu linija koda od 200. U klasi `Repository` sve linije koda su unutar 15 linija koda dok su neke metode klase EventRepository prešle granicu od 15 linija po metodu, ali su unutar gornje granice od 25 linija koda. Metode koje imaju visok broj linija koda (preko 15) imaju kompleksniju strukturu budući da je za manipulaciju nekih entiteta potrebno iterirati po podacima. Izvršne linije koda imaju znatno manje vrijednosti od broja linija koda. Indeks održivosti za klase i metode klasa nalazi se u rasponu 20-100 što ukazuje na dobru održivost.
 
+_Autor: Dominik Josipović_
+
 ### EventServices
 ![Screenshot_2](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/b6722c5c-1b3c-4c43-a74c-8a9b8c03c1e5)
 Ciklomatska složenost metoda klase `EventServices` je većinom u vrijednosti 1 osim metode `UpdateEvent` koja za vrijednost ima 6. Razlog tomu je što metoda mora provjeravati podatke proslijeđenog događaja kako bi se osiguralo ispravno spremanje podataka u bazu. Razina nasljeđivanja klase je 1 budući da klasa ne nasljeđuje niti jednu drugu klasu. Povezanost klasa ne prelazi vrijednost 7 što ukazuje na umjerenu povezanost što je u redu. Broj linija koda nalaze se u rasponu do 15 linija osim metode `UpdateEvent()` koja z vrijednost ima 21 što je još uvijek u redu jer ne prelazi gornju granicu od 25 linija koda. Cijela klasa ima 101 liniju izvršnog koda što je također u redu. Indeks održivosti koda nalazi se u rasponu vrijednosti 20-100 što ukazuje na dobru održivost koda.
 
+_Autor: Dominik Josipović_
 
 ### frmMain
 ![Screenshot_3](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/55521b09-e372-4bc2-98f1-987a0c3cc54b)
 Ciklomatska složenost metoda klase frmMain ne prelazi vrijednost 5. Može se primijetiti kako je razina nasljeđivanja izrazito velika, vrijednost nasljeđivanja iznosi 8. Razina nasljeđivanja je definirana .NET okvirom radi načina kako je klasa definirana te sama implementacija klasa .NET-a ne ovisi o nama. Povezanost klasa je na metodama `RefreshGUI()` i `btnSearch_Click()` viša nego što bi trebala. Razlog tomu je što je `RefreshGUI()` metoda namijenjena da ponovno postavi cijelu formu u početno stanje što zahtijeva uključivanje dosta ostalih objekata drugih klasa i metoda. btnSearch_Click sadrži druge metode koje imaju kompleksnu strukturu i koriste ostale klase kako bi obradile pretraživanje događaja. Cijel klasa ima preko 200 linija izvornog koda. Uzrok domu je što klasa za korisničko sučelje ima dosta metoda i logike kako se što prikazuje te kako se podaci mijenjaju s obzirom na korisničke unose i ostale radnje. Metoda koja ima dosta linija koda je metoda `RefreshGUI()` koja ima 47 linija koda što prelazi gornju granicu od 25 linija. Razlog tomu je što bi logika promjena teksta elemenata sučelja trebala biti izdvojena u funkciju jer sadrži velik broj linija koda koje se koriste samo za tu radnju.
+
+_Autor: Dominik Josipović_
 
 # Jedinično testiranje
 ![Screenshot_9](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/ee6ce9e4-c191-4069-b13e-6fb0c05fa49a)
