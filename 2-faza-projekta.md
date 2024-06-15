@@ -31,6 +31,13 @@ Ciklomatska složenost koda metoda je u redu, vrijednost ne prelazi granicu od 5
 
 _Autor: Dominik Josipović_
 
+## Automatizirana recenzija programskog kôda
+![Screenshot_6](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/150fa62f-972e-4320-9f34-f5e58838361f)
+Automatizirana recenzija ne prikazuje nikakve greške u kodu. Većinom su upozorenja i informacije o pravilnom imenovanju metoda. U upozorenjima možemo vidjeti upozorenje za zakomentiranu liniju koda te upozorenja kako u varijablu može doći do null vrijednosti. U varijablu ne može moći null vrijednost ukoliko aplikaciju koristi jedan korisnik jer je napravljeno tako da se događaj pretražuje ako već postoji u bazi. Informacije o pravilnom imenovanju tiču se metoda koje se aktiviraju na događaj klika gumba te su nazvane prema imenima gumba koji počinju malim slovom te zato i njihove metode koje se aktiviraju na događaj klika počinju malim slovom. Tave greške nije potrebno ispravljati te je odlučeno da se kod ne mijenja.
+
+_Autor: Dominik Josipović_
+
+
 # Jedinično testiranje
 ![Screenshot_9](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/ee6ce9e4-c191-4069-b13e-6fb0c05fa49a)
 
@@ -44,3 +51,15 @@ _Autor: Dominik Josipović_
 ![Screenshot_10](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/7e64b31c-48ea-429e-bc53-43d0a27e22ce)
 
 _Autor: Dominik Josipović_
+
+# Implementacija nove funkcionalnosti
+## Dodavanje događaja
+Korišten je TED pristup. Izabrao sam ovaj pristup iz razloga što se implementira jednostavna funkcionalnost dodavanja događaja. Korištenjem ove metode funkcionalnost je uspješno dodana i napravljena. GitHub Copilot napravio je odličan posao gdje je generirao kod za dodavanje događaja u bazu gdje je bilo potrebno koristiti ChatGPT kako bi se uspješno napisao kod.
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/926c91ad-3feb-43b0-978f-d12582cb8b5c)
+
+Copilot je odlično izgenerirao kod za servis za dodavanje događaja kao i testne slučajeve gdje je većinu njih napisao potpuno sam bez prevelike potrebe za ručnom intervencijom. Bilo je potrebno napisati 2 testa s malim refaktoriranjem, a kasnije je generirao testove koje nije bilo potrebno ispravljati.
+
+![Screenshot_13](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/e146b475-cdad-487e-9e49-1905668bf334)
+![Screenshot_14](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/d34c1477-ec61-4d56-9f1c-2a60eec25f5b)
+
