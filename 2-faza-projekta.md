@@ -9,7 +9,7 @@ _Autor: Dominik Josipović_
 
 ### EventServices
 ![Screenshot_2](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/b6722c5c-1b3c-4c43-a74c-8a9b8c03c1e5)
-Ciklomatska složenost metoda klase `EventServices` je većinom u vrijednosti 1 osim metode `UpdateEvent` koja za vrijednost ima 6. Razlog tomu je što metoda mora provjeravati podatke proslijeđenog događaja kako bi se osiguralo ispravno spremanje podataka u bazu. Razina nasljeđivanja klase je 1 budući da klasa ne nasljeđuje niti jednu drugu klasu. Povezanost klasa ne prelazi vrijednost 7 što ukazuje na umjerenu povezanost što je u redu. Broj linija koda nalaze se u rasponu do 15 linija osim metode `UpdateEvent()` koja z vrijednost ima 21 što je još uvijek u redu jer ne prelazi gornju granicu od 25 linija koda. Cijela klasa ima 101 liniju izvršnog koda što je također u redu. Indeks održivosti koda nalazi se u rasponu vrijednosti 20-100 što ukazuje na dobru održivost koda.
+Ciklomatska složenost metoda klase `EventServices` je većinom u vrijednosti 1 osim metode `UpdateEvent` koja za vrijednost ima 6. Razlog tomu je što metoda mora provjeravati podatke proslijeđenog događaja kako bi se osiguralo ispravno spremanje podataka u bazu. Razina nasljeđivanja klase je 1 budući da klasa ne nasljeđuje niti jednu drugu klasu. Povezanost klasa ne prelazi vrijednost 7 što ukazuje na umjerenu povezanost što je u redu. Broj linija koda nalaze se u rasponu do 15 linija osim metode `UpdateEvent()` koja za vrijednost ima 21 što je još uvijek u redu jer ne prelazi gornju granicu od 25 linija koda. Cijela klasa ima 101 liniju izvršnog koda što je također u redu. Indeks održivosti koda nalazi se u rasponu vrijednosti 20-100 što ukazuje na dobru održivost koda.
 
 _Autor: Dominik Josipović_
 
