@@ -19,6 +19,12 @@ Ciklomatska složenost metoda klase frmMain ne prelazi vrijednost 5. Može se pr
 
 _Autor: Dominik Josipović_
 
+### frmEventDetails
+![Screenshot_4](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/38c4a63d-f479-4e77-a0f6-12ce6c3455ee)
+Ciklomatska složenost metoda klase `frmEventDetails` ne prelazi vrijednost 3 što znači da je složenost koda u metodama u redu. Povezanost klasa većina metoda ima nisku razinu složenosti. Ističe se metoda `InitializeComponent()` koja ima vrijednost 31 što nije ovisno o programeru. Konstruktor klase i metoda frmEventDetails_Load() imaju za vrijednost povezanost klasa 6 iz razloga što postoji logika koja učitava podatke o određenom događaju. `RefreshGUI()` i `btnSaveClick()` metode imaju veliku povezanost iz razloga što se učitava postavljeni jezik prijavljenog korisnika, a prilikom spremanja promjena spremaju se podaci o događaju i računa se datum početka događaja. Dubina nasljeđivanja nije ovisna o programeru nego o .NET okviru. Linije izvršnog koda su u redu, poštuju gornju granicu od 25 linija osim metode `InitializeComponent()` koju se ne može modificirati. Iz tog razloga sama klasa ima dosta linija izvršnog koda. Indeks održivosti za sve metode je iznad 20.
+
+_Autor: Dominik Josipović_
+
 # Jedinično testiranje
 ![Screenshot_9](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/ee6ce9e4-c191-4069-b13e-6fb0c05fa49a)
 
