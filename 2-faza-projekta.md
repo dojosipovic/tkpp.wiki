@@ -71,10 +71,25 @@ _Autor: Dominik Josipović_
 
 _Autor: Dominik Josipović_
 
-
 ![Screenshot_7](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/fe0a1486-9a17-41cb-b1f2-259a2a228d1d)
 
 _Autor: Dominik Josipović_
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/fa863062-66e4-4a19-9118-bb0a67cc81b2)
+
+_Author: Sebastijan Vinko_
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/ec3372ba-e570-4061-8111-4defe35979fd)
+
+_Author: Sebastijan Vinko_
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/050d6b09-a0bc-4970-82d1-00c0dc882366)
+
+_Author: Sebastijan Vinko_
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/b783999b-abf3-4477-af9a-dffe12a1bbb3)
+
+_Author: Sebastijan Vinko_
 # Integracijsko testiranje
 ![Screenshot_10](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/7e64b31c-48ea-429e-bc53-43d0a27e22ce)
 
