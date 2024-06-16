@@ -90,10 +90,20 @@ _Author: Sebastijan Vinko_
 ![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/b783999b-abf3-4477-af9a-dffe12a1bbb3)
 
 _Author: Sebastijan Vinko_
+
 # Integracijsko testiranje
+
 ![Screenshot_10](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/7e64b31c-48ea-429e-bc53-43d0a27e22ce)
 
 _Autor: Dominik Josipović_
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/e38c0ec3-09d7-486d-bc2f-a36fa8ff30d6)
+
+_Author: Sebastijan Vinko_
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/7fb28cf1-ba2e-493c-bc82-bf3ffc35cdb5)
+
+_Author: Sebastijan Vinko_
 
 # Implementacija nove funkcionalnosti
 ## Dodavanje događaja
