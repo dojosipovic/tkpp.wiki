@@ -128,3 +128,43 @@ ChatGPT je izgenerirao ideje za provođenje testova gdje je predložio neke test
 ![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/ed74554f-c181-4edd-a598-1aba2489878f)
 
 _Autor: Dominik Josipović_
+
+Koristio sam TED pristup. Iz razloga što sam bolje upoznat sa tim pristupom nego sa TDD. Imao sam dobro iskustvo jer sam već iskusan u ovom pristupu. GitHub Copilot mi je pomogao sa pisanjem programske logike, ali vjerujem da mogu i sam napisati programsku logiku. <br>
+
+Kod ChatGPT-a rekao sam što želim te sam mu poslao sav kod koji se koristi kod implementacije dodavanja novog korisnika. <br>
+_Author: Sebastijan Vinko_ <br>
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/d60f39d1-e302-4dec-9d18-44fc6c08064c)<br>
+_Author: Sebastijan Vinko_ <br>
+
+ChatGPT mi je odgovorio sa idejama za testne slučajeve, ali mi je dao i programski kod za testove. <br>
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/a1f8f0f9-a62b-4f3b-875f-bbbac635e2db)<br>
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/24ec7992-d25f-4682-b639-0f961160761b)<br>
+_Author: Sebastijan Vinko_ <br>
+
+Zatim sam ga zamolio da makne SetUp() jer to bi značilo da bi trebao mijenjati sve ostale testove. <br>
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/dc91216e-6642-4338-be09-ebd0cfdb85f6)<br>
+_Author: Sebastijan Vinko_ <br>
+
+Greška je što je on stavio [Test] a ne  [Fact] te AreEqual ne postoji. <br>
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/90eb336f-0958-4d8f-93fa-38c716f0d6fc)<br>
+_Author: Sebastijan Vinko_ <br>
+
+Zatim nemogu pristupiti repo zbog razine pristupa pa sam samo zamijenio existingUsername sa „admin“ <br>
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/577b0283-b7df-4351-8d4e-d355b3ec05c7)<br>
+_Author: Sebastijan Vinko_ <br>
+
+Većina testova kod prvog pokretanja je prošlo, a 2 nisu. Naravno nisu prošli iz razloga što je jedan prošao i dodao Ivan Ivić i svi ostali su nakon tog padali. <br>
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/21afc782-3839-42bb-b491-c8a4485b9c8c)<br>
+_Author: Sebastijan Vinko_ <br>
+
+Nakon ponovnog pokretanja naravno svi tri padaju jer već postoji korisnik, trebalo bi sada makivati korisnika prije pokretanja testova i promijeniti imena kako bi svi mogli proći ako se pokrenu istovremeno. <br>
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/e7792119-16f3-423d-922a-ff0a1e042520)<br>
+_Author: Sebastijan Vinko_ <br>
+
+Te sam morao promijeniti Passw@rd123 u Passw@rd jer lozinki je maximalna dužina 10.<br>
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/daa673b2-eab1-4296-a3ee-9d9ce7d8cb65) <br>
+_Author: Sebastijan Vinko_ <br>
+
+Sve u svemu ChatGPT je dobar, ali jedino je dobar za davati ideje svakako i njega treba ispravljati nekad jedino ako opet postavimo upit da nam ispravi grešku koju je on napravio. <br>
+_Author: Sebastijan Vinko_
