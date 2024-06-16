@@ -31,12 +31,23 @@ Ciklomatska složenost koda metoda je u redu, vrijednost ne prelazi granicu od 5
 
 _Autor: Dominik Josipović_
 
+### Services
+Ciklomatička složenost (eng. Cyclomatic complexity) – kod servisa najviša složenost dolazi do 5 što je na sredini granice za jednostavan i razumljiv kod. Što je i više nego prihvatljivo.
+Povezanost klasa (eng. Clas coupling) – kod servisa  6 klasa ima više od 10 povezanost klasa u PDFService-u što nije u redu, potrebno je smanjiti povezanost. U UserServices nalaze se dvije funkcije sa 9 i jedna sa 7, ali to nije potrebno mijenjati.
+Dubina nasljeđivanja (eng. Depth of inheritance) – kod servisa je vrijednost 1 što je optimalno.
+Broj linija izvornog i izvršnog koda (eng. Lines of Executable code) – kod servisa puno linija kod jedino se pojavljuje kod PDFPrintPage, a to je zbog toga što ručno upisujem na stranicu fiksne podatke, mislim da ovdje nije potrebno smanjivati linije koda, jer svakako bi se linija koda pretvorila u pozivanje metode, a to nema smisla.
+Indeks održljivosti (eng. Maintainability index) – kod servisa svugdje je vrijednost iznad 20 što označava dobru održljivost što znači da nema potrebe za promjenom.
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/19f2936e-0cb0-4144-a0cb-feca09e02397)
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/437d22fb-7cdf-4996-b6e2-10aa97ca30c9)
+
+_Author: Sebastijan Vinko_
+
 ## Automatizirana recenzija programskog kôda
 ![Screenshot_6](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/150fa62f-972e-4320-9f34-f5e58838361f)
 Automatizirana recenzija ne prikazuje nikakve greške u kodu. Većinom su upozorenja i informacije o pravilnom imenovanju metoda. U upozorenjima možemo vidjeti upozorenje za zakomentiranu liniju koda te upozorenja kako u varijablu može doći do null vrijednosti. U varijablu ne može moći null vrijednost ukoliko aplikaciju koristi jedan korisnik jer je napravljeno tako da se događaj pretražuje ako već postoji u bazi. Informacije o pravilnom imenovanju tiču se metoda koje se aktiviraju na događaj klika gumba te su nazvane prema imenima gumba koji počinju malim slovom te zato i njihove metode koje se aktiviraju na događaj klika počinju malim slovom. Tave greške nije potrebno ispravljati te je odlučeno da se kod ne mijenja.
 
 _Autor: Dominik Josipović_
-
 
 # Jedinično testiranje
 ![Screenshot_9](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/ee6ce9e4-c191-4069-b13e-6fb0c05fa49a)
