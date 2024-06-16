@@ -56,6 +56,8 @@ Indeks održljivosti (eng. Maintainability index) – kod formi također je svug
 ![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/3d1715a8-00a4-4c0c-aaae-892b360bf4d3)
 ![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/76f0909a-cab3-401a-ad13-6b8559f92421)
 
+_Author: Sebastijan Vinko_ <br> <br>
+Zadovoljan sam sa rezultatima, ekstremne vrijednosti su na očekivanim mjestima, gdje nije potrebno provesti promijene.<br> <br>
 _Author: Sebastijan Vinko_
 
 ## Automatizirana recenzija programskog kôda
