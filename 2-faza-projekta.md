@@ -32,14 +32,29 @@ Ciklomatska složenost koda metoda je u redu, vrijednost ne prelazi granicu od 5
 _Autor: Dominik Josipović_
 
 ### Services
-Ciklomatička složenost (eng. Cyclomatic complexity) – kod servisa najviša složenost dolazi do 5 što je na sredini granice za jednostavan i razumljiv kod. Što je i više nego prihvatljivo.
-Povezanost klasa (eng. Clas coupling) – kod servisa  6 klasa ima više od 10 povezanost klasa u PDFService-u što nije u redu, potrebno je smanjiti povezanost. U UserServices nalaze se dvije funkcije sa 9 i jedna sa 7, ali to nije potrebno mijenjati.
-Dubina nasljeđivanja (eng. Depth of inheritance) – kod servisa je vrijednost 1 što je optimalno.
-Broj linija izvornog i izvršnog koda (eng. Lines of Executable code) – kod servisa puno linija kod jedino se pojavljuje kod PDFPrintPage, a to je zbog toga što ručno upisujem na stranicu fiksne podatke, mislim da ovdje nije potrebno smanjivati linije koda, jer svakako bi se linija koda pretvorila u pozivanje metode, a to nema smisla.
+Ciklomatička složenost (eng. Cyclomatic complexity) – kod servisa najviša složenost dolazi do 5 što je na sredini granice za jednostavan i razumljiv kod. Što je i više nego prihvatljivo.<br>
+Povezanost klasa (eng. Clas coupling) – kod servisa  6 klasa ima više od 10 povezanost klasa u PDFService-u što nije u redu, potrebno je smanjiti povezanost. U UserServices nalaze se dvije funkcije sa 9 i jedna sa 7, ali to nije potrebno mijenjati.<br>
+Dubina nasljeđivanja (eng. Depth of inheritance) – kod servisa je vrijednost 1 što je optimalno.<br>
+Broj linija izvornog i izvršnog koda (eng. Lines of Executable code) – kod servisa puno linija kod jedino se pojavljuje kod PDFPrintPage, a to je zbog toga što ručno upisujem na stranicu fiksne podatke, mislim da ovdje nije potrebno smanjivati linije koda, jer svakako bi se linija koda pretvorila u pozivanje metode, a to nema smisla.<br>
 Indeks održljivosti (eng. Maintainability index) – kod servisa svugdje je vrijednost iznad 20 što označava dobru održljivost što znači da nema potrebe za promjenom.
 
 ![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/19f2936e-0cb0-4144-a0cb-feca09e02397)
 ![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/437d22fb-7cdf-4996-b6e2-10aa97ca30c9)
+
+_Author: Sebastijan Vinko_
+
+### Forme
+
+Ciklomatička složenost (eng. Cyclomatic complexity) – kod formi najviša složenost je kao i kod servisa (5) što je prihvatljivo.<br>
+Povezanost klasa (eng. Clas coupling) – kod formi RefreshGUI ima veliku vrijednost od 9 i 10, ali to nije potrebno mijenjat jer normalno da je povezani sa puno klasa jer on sve osvježava. Te se također pojavljuje InitializeComponent sa 15, 21 i 16 vrijednostima što se također ne mora rastavljati jer je to inicijaliziranje i normalno da je on povezan sa jako puno klasa.<br>
+Dubina nasljeđivanja (eng. Depth of inheritance) – kod formi je 8 što je prevelika dubina nasljeđivanja, ali to se nema smisla smanjivati kod formi.<br>
+Broj linija izvornog i izvršnog koda (eng. Lines of Executable code) – kod formi opet najviše vrijednosti imaju RefreshGUI i InitializeComponent te dodatna učitavanja forme. Kod btnSave ima 33 linija kod, ali to je zbog 4 if-a i 2 elseif-a i tu se dobiva puno linija koda, a zapravo se obrađuju samo 11 što mislim da je uredu.<br>
+Indeks održljivosti (eng. Maintainability index) – kod formi također je svugdje vrijednost iznad 20 što označava dobru održljivost što znači da nema potrebe za promjenom
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/f24f7e77-7469-496e-944a-d5910aad16f0)
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/1a0aa584-272d-496a-8582-e376a438e8b5)
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/3d1715a8-00a4-4c0c-aaae-892b360bf4d3)
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/76f0909a-cab3-401a-ad13-6b8559f92421)
 
 _Author: Sebastijan Vinko_
 
