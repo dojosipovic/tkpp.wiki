@@ -60,11 +60,68 @@ _Author: Sebastijan Vinko_ <br> <br>
 Zadovoljan sam sa rezultatima, ekstremne vrijednosti su na očekivanim mjestima, gdje nije potrebno provesti promijene.<br> <br>
 _Author: Sebastijan Vinko_
 
+### BusinesLogicLayer (services)
+
+**Ciklomatska složenost (Cyclomatic Complexity)** – prikazuje broj različitih putanja kojima je moguće proći kroz programski kod. U mojem primjeru razina kompleksnosti ne prelazi 2, te samim time ulazi u raspon 1 – 10 kojeg tumačimo kao “Jednostavan i lako razumljiv kod”.
+
+**Povezanost klasa (Clas coupling)** – mjera koja pokazuje s koliko različitih klasa je neka klasa povezana. Unutar  UserService klase koje se tiču mojih funkcionalnosti imaju povezanost koja varira od 1 – 9, većina pripada u kategoriju niske razine povezanosti, dok dvije klase pripadaju umjerenoj razini povezanosti.  Unutar CategoryServices najviša ocjena povezanosti klase ima ocjenu povezanosti 6 što i nije toliko strašno i pripada u kategoriju umjerene razine povezanosti i možda bi se moglo napraviti neko poboljšanje, no nije nužno, ostale klase imaju povezanosti 1 – 2 što rezultira niskom razinom povezanost . Unutar RequestCategoryServices najviša ocjena povezanosti klasa iznosi 8, dok ostale ocjene variraju od 2 – 6 gdje nešto pripada u kategoriju niske razine povezanosti, dok su ocjene veće od 5 u kategoriji umjerene razine povezanosti. Ove ocjene su prihvatljive I nije ih potrebno mijenjati.
+
+**Dubina nasljeđivanja (Depth of inheritance)** – unutar servisa ocjene nasljeđivanja su od 1 – 2 što predstavlja optimalnu dubinu nasljeđivanja.
+
+**Broj linija izvornog I izvršnog koda (Lines of Executable code)** – Linije koda unutar UserServices unutar klasa kreću se od 1 – 17 što zadovoljava metodu palca i sve zajedno cijeli repozitorij ima 155 linija koda i zadovoljava princip jedne odgovornosti. Također ista je stvar i s CategoryServices i RequestCategoryServices koji oba zadovoljavaju kriterije.
+
+**Indeks održivosti (Maintainability index)** – unutar UserService indeks održivosti veći je od 20 štoviše bliže je rezultatu 100 što sugerira na dobru održivost programskog koda. Također ista je situacija i unutar CategoryServices i RequestCategoryServices, rezultati su jako blizu rezultata 100.
+
+![UserServices](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/dbae931c-ba5b-4bad-a683-49c107c25362)
+![CategoryServices](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/2fa6724d-d0aa-4089-addb-74f8e4535eb0)
+![RequestCategoryServices](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/af4cfe38-2e1e-4b6b-a7a3-d24e31e41825)
+
+_Autor: Karlo Mikec_
+
+### DataAccessLayer (repository)
+
+**Ciklomatska složenost (Cyclomatic Complexity)** – Unutar sva tri repozitorija razina kompleksnosti se kreće od 1 do 6, gdje se unutar CategoryRepository javlja jedna razina kompleksnosti s ocjenom 6, što sve zajedno pripada u jednostavan i lako razumljiv kod.
+
+**Povezanost klasa (Clas coupling)** –  Unutar UserRepository postoji jedna razina povezanosti s ocjenom 14 što nije dobro i potrebno je smanjiti povezanost, ostale ocjene variraju od 1 do 10 što može proći.
+
+**Dubina nasljeđivanja (Depth of inheritance)** – Dubina nasljeđivanja u sva tri repozitorija iznosi 2, što se smatra optimalnom dubinom nasljeđivanja.
+
+**Broj linija izvornog I izvršnog koda (Lines of Executable code)** – Broj linija koda klasa unutar svakog od tri repozitorija varira od 3 – 24 što se smatra optimalnim I nije potrebno raditi refaktoriranje i dekomponiranje.
+
+**Indeks održivosti (Maintainability index)** – indeks održivosti klasa u sva tri repozitorija veći je od 20, što više bliže je broju 100, što sugerira dobrom održivosti programskog koda.
+
+![UserRepository](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/443e5cfb-6504-4ccf-949d-175d860e1b1b)
+![RequestCategoryRepository](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/c711988c-1fdd-47b9-8f9e-d52bc6ce16eb)
+![CategoryRepository](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/3257ad90-f138-41b9-9f59-f1c4ec3a9368)
+
+_Autor: Karlo Mikec_
+
+### PresentationLayer (forme)
+**Ciklomatska složenost (Cyclomatic Complexity)** – Razina kompleksnosti unutar sva tri repozitorija ne prolazi ocjenu 6, što nam poručuje da je jednostavan i lako razumljiv kod
+
+**Povezanost klasa (Clas coupling)** – par klasa unutar repozitorija imaju ocjenu veću od 20, što nije dobro I treba smanjiti razinu povezanosti
+
+**Dubina nasljeđivanja (Depth of inheritance)** –  dubina nasljeđivanja iznosi 8 što je prevelika dubina nasljeđivanja
+
+**Broj linija izvornog I izvršnog koda (Lines of Executable code)** – broj linija nekih klasa prelazi 140+ ali to je kod InitializeComponent I kod RefreshGUI pa ja to ne bi dirao, ostale klase zadovoljavaju kriterije da imaju do najviše 25 linija koda.
+
+**Indeks održivosti (Maintainability index)** – indeks održivosti je pozitivno visok i veći je od 20, što sugerira dobrom održivosti programskog koda
+
+![frmProfil](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/7a684f43-1cf0-46f3-a22b-fa866aab3635)
+![frmLogin](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/f73dbd9f-f50d-49c4-84b3-cb86485eec02)
+![frmCategory](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/6d9eb4af-e2da-4b05-8f6e-985443a4230e)
+
+_Autor: Karlo Mikec_
+
 ## Automatizirana recenzija programskog kôda
 ![Screenshot_6](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/150fa62f-972e-4320-9f34-f5e58838361f)
 Automatizirana recenzija ne prikazuje nikakve greške u kodu. Većinom su upozorenja i informacije o pravilnom imenovanju metoda. U upozorenjima možemo vidjeti upozorenje za zakomentiranu liniju koda te upozorenja kako u varijablu može doći do null vrijednosti. U varijablu ne može moći null vrijednost ukoliko aplikaciju koristi jedan korisnik jer je napravljeno tako da se događaj pretražuje ako već postoji u bazi. Informacije o pravilnom imenovanju tiču se metoda koje se aktiviraju na događaj klika gumba te su nazvane prema imenima gumba koji počinju malim slovom te zato i njihove metode koje se aktiviraju na događaj klika počinju malim slovom. Tave greške nije potrebno ispravljati te je odlučeno da se kod ne mijenja.
 
 _Autor: Dominik Josipović_
+
+Automatizirana recenzija pokazala je samo upozorenja vezana uz imenovanje varijabli i metoda. Sugestije su vezane uz pravilno imenovanje varijabli i moguće null vrijednosti, no kako je aplikacija namijenjena administratoru, null vrijednosti nisu problem. Metode za koje su javljena upozorenja, imenovane su prema elementu na koji se vežu, a to su većinom gumbovi i zbog toga počinju malim slovom. Tim je odlučio da ne mijenja ta imena jer ne utječu na integritet aplikacije.
+
+_Autor: Karlo Mikec
 
 # Jedinično testiranje
 ![Screenshot_9](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/ee6ce9e4-c191-4069-b13e-6fb0c05fa49a)
@@ -91,6 +148,28 @@ _Author: Sebastijan Vinko_
 
 _Author: Sebastijan Vinko_
 
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/a1a6eb54-e7eb-4b96-9eb9-51ca52c3ebcc)
+
+_Author: Karlo Mikec_
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/4fac8706-4b03-4c65-b4bf-7226a3bee457)
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/163535d4-3380-45a0-b561-120714be4ad6)
+
+_Author: Karlo Mikec_
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/975bf082-34f8-460b-a123-1fc8a60f64ec)
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/57cba435-31d4-4b36-9f03-6c2a2278f26b)
+
+_Author: Karlo Mikec_
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/8f790827-4a79-4be9-8f4e-9a9c458db4e0)
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/ad63f690-5194-43e5-93e4-4ad6cdbbd5e1)
+
+_Author: Karlo Mikec_
+
 # Integracijsko testiranje
 
 ![Screenshot_10](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126573734/7e64b31c-48ea-429e-bc53-43d0a27e22ce)
@@ -104,6 +183,23 @@ _Author: Sebastijan Vinko_
 ![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/126497433/7fb28cf1-ba2e-493c-bc82-bf3ffc35cdb5)
 
 _Author: Sebastijan Vinko_
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/c339be5d-b09c-4c98-9580-7e1563147873)
+
+_Author: Karlo Mikec_
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/dc7f4eeb-469d-49f9-8fa3-7de0c349e0df)
+
+_Author: Karlo Mikec_
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/bb608058-2691-4d80-8e9a-afa77370f5bb)
+
+_Author: Karlo Mikec_
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/e7e74485-3143-4f7d-8a6d-d3c8a3125a6d)
+
+_Author: Karlo Mikec_
+
 
 # Implementacija nove funkcionalnosti
 ## Dodavanje događaja
@@ -168,3 +264,31 @@ _Author: Sebastijan Vinko_ <br>
 
 Sve u svemu ChatGPT je dobar, ali jedino je dobar za davati ideje svakako i njega treba ispravljati nekad jedino ako opet postavimo upit da nam ispravi grešku koju je on napravio. <br>
 _Author: Sebastijan Vinko_
+
+## Izmjena imena korisnika
+ChatGPT predložio mi je koju bi novu funkcionalnost mogao implementirati u EventBuddy aplikaciji. Predložio mi je da dodam na profilu dio gdje korisnik može promijeniti svoje ime u aplikaciji.
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/236d9cc6-22fa-4031-9231-64f4880ae8a5)
+_Author: Karlo Mikec_
+
+Dalje sam koristio GitHub Copilot za modificiranje postojećeg koda. Prvo je na formu dodan još jedan textbox gdje će korisnik unositi svoje ime. Unutar metode btnSave_Click dodano je sljedeće:
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/dd78daae-9733-400e-a9d3-ec3428742e6f)
+_Author: Karlo Mikec_
+
+Zatim modificirana je metoda updateUserDetails:
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/98c0f7ff-fd57-473d-8609-d2ba9ed942a0)
+_Author: Karlo Mikec_
+
+Ovim promjena, korisnik kada unese novo ime u polje za unos imena, njegovo novo ime zajedno s lozinkom biti će pohranjen u bazu podataka.
+Napisan je unit test za novu funkcionalnost koji je uspješno prošao. Također napravljen je i integracijski test.
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/ad9ca4a5-bd7e-4040-98f6-3e7f1e303bf2)
+
+![image](https://github.com/foivz/tkipp24-projects-djosipovi-svinko-kmikec/assets/100701428/9d6e36fc-4bbb-4be2-b927-577ced0851ef)
+_Author: Karlo Mikec_
+
+Moje iskustvo s korištenjem ChatGPTa je vrlo pozitivno. Daje dobre prijedloge i dobra je pomoć npr. kada treba razriješiti neki error. Također pozitivno iskustvo imam i s GitHub Copilotom, jer stvarno predlaže dobar kod koji mi je potreban u tom trenutku ili predloži kod kojem su potrebne manje izmjene ili prilagodbe. Svakom novijom verzijom ChatGPT je sve moćniji i treba ga iskoristiti za vlastiti napredak.
+_Author: Karlo Mikec_
+
